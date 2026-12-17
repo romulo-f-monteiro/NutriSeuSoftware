@@ -142,22 +142,6 @@
     50% { transform: translateY(-5px); }
 }
 .pwa-pulse { animation: pwaBounce 2s infinite; }
-
-/* AI Typing & Chat Animation */
-@keyframes dotPulse {
-    0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
-    40% { transform: scale(1); opacity: 1; }
-}
-.typing-dot {
-    display: inline-block;
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background-color: #6366f1;
-    animation: dotPulse 1.4s infinite ease-in-out both;
-}
-.typing-dot:nth-child(1) { animation-delay: -0.32s; }
-.typing-dot:nth-child(2) { animation-delay: -0.16s; }
     </style>
 </head>
 <body class="antialiased selection:bg-brand-500 selection:text-white">
@@ -186,7 +170,7 @@
                 </div>
             </div>
             <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
-                <a href="#ia-assistente" class="hover:text-brand-600 transition-colors">IA no Painel</a>
+                <a href="#plano-alimentar" class="hover:text-brand-600 transition-colors">Plano Alimentar</a>
                 <a href="#agenda-online" class="hover:text-brand-600 transition-colors">Agenda Online</a>
                 <a href="#nutrilab" class="hover:text-brand-600 transition-colors">NutriLab</a>
                 <a href="#pwa" class="hover:text-brand-600 transition-colors">Instalação</a>
@@ -305,146 +289,71 @@
         </div>
     </section>
 
-    <!-- NEW SECTION: INTELIGÊNCIA ARTIFICIAL INTEGRADA -->
-    <section id="ia-assistente" class="py-20 md:py-28 bg-white border-b border-gray-200 overflow-hidden relative">
+    <!-- NEW SECTION: PLANO ALIMENTAR INTUITIVO + FOLHA EM BRANCO COM @ -->
+    <section id="plano-alimentar" class="py-20 md:py-28 bg-white border-b border-gray-200 overflow-hidden relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
                 
-                <!-- Coluna Esquerda: Descrição Objetiva -->
+                <!-- Coluna Esquerda: Texto Objetivo e Convincente -->
                 <div class="lg:col-span-6 text-left">
-                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-600 font-bold text-xs mb-4 uppercase tracking-wider">
-                        ✨ Uma das funcionalidades que os nutris amam
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-purple-50 border border-purple-200 text-purple-700 font-bold text-xs mb-4 uppercase tracking-wider">
+                        🥗 Prescrição Ágil e Visual
                     </div>
                     
                     <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 leading-tight mb-5">
-                        Incorpore sua IA e deixe ela <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-cyan-500">operar o painel por você.</span>
+                        Plano alimentar <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-brand-500">100% intuitivo</span> — até em folha em branco.
                     </h2>
                     
                     <p class="text-base sm:text-lg text-gray-600 mb-6 leading-relaxed">
-                        Conecte o <strong>Claude, ChatGPT ou Muse</strong> diretamente ao seu software. Peça por texto ou áudio e o assistente executa no sistema: consulta sua agenda, cadastra pacientes, monta dietas e altera dados — <strong>tudo sob a sua supervisão</strong>.
+                        Monte dietas completas em minutos, sem telas complicadas. Acompanhe metas de calorias e macros em tempo real ou use o modo <strong>folha em branco</strong>: digite livremente e use <strong>@arroz</strong> para puxar alimentos do banco com cálculo automático.
                     </p>
 
-                    <!-- Recursos objetivos em bullets -->
-                    <div class="space-y-3 mb-7">
-                        <div class="flex items-start gap-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
-                            <span class="text-indigo-600 text-lg mt-0.5">📅</span>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 bg-purple-50/60 p-3.5 rounded-xl border border-purple-100">
+                            <span class="text-purple-700 text-lg mt-0.5">⚡</span>
                             <div>
-                                <h3 class="text-sm font-bold text-gray-900">Consulta e organiza sua agenda</h3>
-                                <p class="text-xs text-gray-600">Pergunte quem são os pacientes do dia ou peça para remarcar horários sem abrir o computador.</p>
+                                <h3 class="text-sm font-bold text-gray-900">Folha em branco com atalho <span class="text-purple-700">@</span></h3>
+                                <p class="text-xs text-gray-600">Digite a dieta como em um bloco de notas: ao escrever <strong>@arroz</strong>, os alimentos do banco já aparecem e são calculados na hora.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
-                            <span class="text-indigo-600 text-lg mt-0.5">🥗</span>
+                            <span class="text-brand-600 text-lg mt-0.5">📊</span>
                             <div>
-                                <h3 class="text-sm font-bold text-gray-900">Monta planos alimentares e cadastra pacientes</h3>
-                                <p class="text-xs text-gray-600">Envie os dados ou a estrutura da dieta e a IA preenche tudo no prontuário para você revisar.</p>
+                                <h3 class="text-sm font-bold text-gray-900">Cálculos e gráficos automáticos</h3>
+                                <p class="text-xs text-gray-600">Círculos por refeição e gráfico da dieta com divisão exata de proteínas, carboidratos, gorduras e calorias.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
-                            <span class="text-indigo-600 text-lg mt-0.5">🛡️</span>
+                            <span class="text-brand-600 text-lg mt-0.5">📄</span>
                             <div>
-                                <h3 class="text-sm font-bold text-gray-900">100% sob sua supervisão</h3>
-                                <p class="text-xs text-gray-600">Você confere e aprova cada alteração antes de liberar qualquer informação para o paciente.</p>
+                                <h3 class="text-sm font-bold text-gray-900">Opções de substituição e PDF pronto</h3>
+                                <p class="text-xs text-gray-600">Adicione <em>Opção 1, Opção 2</em>, reutilize receitas salvas e gere um PDF profissional com um clique.</p>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- Selo de compatibilidade -->
-                    <div class="flex flex-wrap items-center gap-2 text-xs font-semibold text-gray-500">
-                        <span>Compatível com:</span>
-                        <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">Claude</span>
-                        <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-100">ChatGPT</span>
-                        <span class="px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 border border-cyan-100">Muse</span>
                     </div>
                 </div>
 
-                <!-- Coluna Direita: Simulador Interativo do Celular com Teclado e IA Executando -->
-                <div class="lg:col-span-6 flex flex-col items-center">
-                    <div class="text-center mb-3">
-                        <span class="text-[11px] font-bold uppercase tracking-widest text-indigo-600">Teste na prática</span>
-                        <p class="text-xs text-gray-500">Toque em um comando ou digite abaixo para ver a IA alterando o projeto</p>
-                    </div>
-
-                    <!-- Frame do Celular Interativo -->
-                    <div class="w-[310px] sm:w-[335px] bg-gray-900 rounded-[2.6rem] border-[10px] border-gray-900 shadow-2xl overflow-hidden flex flex-col relative">
-                        <!-- Notch -->
-                        <div class="h-5 bg-gray-900 w-28 mx-auto rounded-b-xl z-20"></div>
-                        
-                        <!-- Barra Superior do Chat IA -->
-                        <div class="bg-gradient-to-r from-indigo-600 to-cyan-500 px-4 py-3 text-white flex items-center justify-between">
-                            <div class="flex items-center gap-2.5">
-                                <div class="w-8 h-8 rounded-xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-sm font-black">✨</div>
-                                <div>
-                                    <div class="text-xs font-extrabold leading-tight">Assistente IA · Seu Painel</div>
-                                    <div class="text-[10px] text-white/85 flex items-center gap-1">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-300 inline-block"></span> Conectado ao seu software
-                                    </div>
+                <!-- Coluna Direita: Mockup Visual fiel à interface do Plano Alimentar -->
+                <div class="lg:col-span-6 space-y-4">
+                    <!-- Card: Modo Folha em Branco com @arroz -->
+                    <div class="bg-gradient-to-br from-purple-50 to-white border border-purple-200 rounded-3xl p-5 shadow-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-extrabold text-purple-900">📝 Modo folha em branco</span>
+                            <span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full">Cálculo automático</span>
+                        </div>
+                        <div class="bg-white border border-gray-200 rounded-xl p-3.5 text-xs text-gray-700 font-medium shadow-inner">
+                            <span class="text-gray-400">Almoço: </span>
+                            <span class="bg-purple-100 text-purple-800 px-1.5 py-0.5 rounded font-bold">@arroz</span>
+                            <span class="animate-pulse text-purple-600 font-bold">|</span>
+                            <div class="mt-2.5 pt-2 border-t border-gray-100 space-y-1.5 text-[11px]">
+                                <div class="flex justify-between items-center bg-purple-50/70 px-2.5 py-1.5 rounded-lg">
+                                    <span class="font-bold text-gray-900">Arroz integral cozido · 100g</span>
+                                    <span class="text-purple-700 font-bold">124 kcal</span>
                                 </div>
-                            </div>
-                            <span class="text-[9px] bg-black/20 px-2 py-0.5 rounded-full font-bold">Sob supervisão</span>
-                        </div>
-
-                        <!-- Área de Mensagens e Ação no Painel -->
-                        <div id="ai-chat-feed" class="bg-slate-50 h-[270px] overflow-y-auto p-3.5 space-y-3 text-xs no-scrollbar">
-                            <!-- Mensagem inicial da IA -->
-                            <div class="flex items-start gap-2">
-                                <div class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0 font-bold text-[10px]">IA</div>
-                                <div class="bg-white border border-gray-200 rounded-2xl rounded-tl-sm p-2.5 text-gray-700 shadow-sm leading-relaxed">
-                                    Olá! Estou conectado ao seu painel. O que você gostaria que eu fizesse agora?
+                                <div class="flex justify-between items-center px-2.5 py-1 text-gray-600">
+                                    <span>Arroz branco cozido · 100g</span>
+                                    <span>128 kcal</span>
                                 </div>
-                            </div>
-                        </div>
-
-                        <!-- Atalhos rápidos de comando -->
-                        <div class="bg-white border-t border-gray-100 px-2.5 py-2 flex gap-1.5 overflow-x-auto no-scrollbar">
-                            <button type="button" onclick="triggerAiDemo('agenda')" class="shrink-0 text-[10px] font-bold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 px-2.5 py-1.5 rounded-lg border border-indigo-100 transition-colors">
-                                📅 Ver agenda de hoje
-                            </button>
-                            <button type="button" onclick="triggerAiDemo('dieta')" class="shrink-0 text-[10px] font-bold bg-emerald-50 hover:bg-emerald-100 text-emerald-700 px-2.5 py-1.5 rounded-lg border border-emerald-100 transition-colors">
-                                🥗 Montar dieta 1.800 kcal
-                            </button>
-                            <button type="button" onclick="triggerAiDemo('cadastrar')" class="shrink-0 text-[10px] font-bold bg-cyan-50 hover:bg-cyan-100 text-cyan-700 px-2.5 py-1.5 rounded-lg border border-cyan-100 transition-colors">
-                                👤 Cadastrar Maria Souza
-                            </button>
-                        </div>
-
-                        <!-- Campo de Digitação -->
-                        <form onsubmit="handleCustomAiInput(event)" class="bg-white px-2.5 py-2 border-t border-gray-200 flex items-center gap-1.5">
-                            <input id="ai-user-input" type="text" placeholder="Peça algo para a IA..." class="flex-1 bg-gray-100 text-gray-800 text-[11px] px-3 py-2 rounded-full outline-none focus:ring-2 focus:ring-indigo-500" />
-                            <button type="submit" aria-label="Enviar comando" class="w-8 h-8 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white flex items-center justify-center shrink-0 transition-colors">
-                                ➤
-                            </button>
-                        </form>
-
-                        <!-- Teclado Virtual Ilustrativo do Celular -->
-                        <div class="bg-slate-200 px-1.5 pt-2 pb-3 select-none border-t border-slate-300">
-                            <div class="grid grid-cols-10 gap-1 mb-1">
-                                <button type="button" onclick="appendAiKey('Q')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">Q</button>
-                                <button type="button" onclick="appendAiKey('W')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">W</button>
-                                <button type="button" onclick="appendAiKey('E')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">E</button>
-                                <button type="button" onclick="appendAiKey('R')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">R</button>
-                                <button type="button" onclick="appendAiKey('T')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">T</button>
-                                <button type="button" onclick="appendAiKey('Y')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">Y</button>
-                                <button type="button" onclick="appendAiKey('U')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">U</button>
-                                <button type="button" onclick="appendAiKey('I')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">I</button>
-                                <button type="button" onclick="appendAiKey('O')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">O</button>
-                                <button type="button" onclick="appendAiKey('P')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">P</button>
-                            </div>
-                            <div class="grid grid-cols-9 gap-1 px-2 mb-1">
-                                <button type="button" onclick="appendAiKey('A')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">A</button>
-                                <button type="button" onclick="appendAiKey('S')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">S</button>
-                                <button type="button" onclick="appendAiKey('D')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">D</button>
-                                <button type="button" onclick="appendAiKey('F')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">F</button>
-                                <button type="button" onclick="appendAiKey('G')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">G</button>
-                                <button type="button" onclick="appendAiKey('H')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">H</button>
-                                <button type="button" onclick="appendAiKey('J')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">J</button>
-                                <button type="button" onclick="appendAiKey('K')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">K</button>
-                                <button type="button" onclick="appendAiKey('L')" class="bg-white rounded py-1.5 text-[10px] font-bold text-gray-800 shadow-sm active:bg-gray-100">L</button>
-                            </div>
-                            <div class="flex gap-1 px-1">
-                                <button type="button" onclick="appendAiKey(' ')" class="flex-1 bg-white rounded py-1.5 text-[10px] font-semibold text-gray-600 shadow-sm active:bg-gray-100">espaço</button>
-                                <button type="button" onclick="backspaceAiKey()" class="px-3 bg-slate-300 rounded py-1.5 text-[10px] font-bold text-gray-700 shadow-sm active:bg-slate-400">⌫</button>
-                                <button type="button" onclick="handleCustomAiInput(event)" class="px-3 bg-indigo-600 rounded py-1.5 text-[10px] font-bold text-white shadow-sm active:bg-indigo-700">Enviar</button>
                             </div>
                         </div>
                     </div>
@@ -454,99 +363,30 @@
         </div>
     </section>
 
-    <!-- NEW SECTION: AGENDA ONLINE COM LINK PÚBLICO -->
-    <section id="agenda-online" class="py-20 md:py-28 bg-[#f8f9fa] border-b border-gray-200 overflow-hidden relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <!-- NEW SECTION: AGENDA ONLINE (RESUMIDA E OBJETIVA) -->
+    <section id="agenda-online" class="py-16 md:py-24 bg-[#f8f9fa] border-b border-gray-200 overflow-hidden relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white border border-gray-200 rounded-3xl p-6 sm:p-10 shadow-lg flex flex-col md:flex-row items-center justify-between gap-8">
                 
-                <!-- Coluna Esquerda: Card Visual do Agendamento Online + Aviso IA -->
-                <div class="lg:col-span-6 order-2 lg:order-1">
-                    <div class="bg-white border border-gray-200 rounded-3xl p-5 sm:p-6 shadow-xl space-y-4">
-                        <!-- Barra Superior igual ao painel real -->
-                        <div class="flex flex-wrap items-center justify-between gap-3 bg-amber-50/70 border border-amber-200/80 rounded-2xl p-3.5">
-                            <div class="flex items-center gap-3">
-                                <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-lg shrink-0">🔗</div>
-                                <div>
-                                    <div class="flex items-center gap-2">
-                                        <span class="text-sm font-extrabold text-gray-900">Agendamento online</span>
-                                        <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-bold">Ligado</span>
-                                    </div>
-                                    <p class="text-[11px] text-gray-600 mt-0.5">Envie o link: o paciente escolhe um horário livre e você aceita ou recusa.</p>
-                                </div>
-                            </div>
-                            <button type="button" onclick="copyBookingLink(this)" class="px-3 py-1.5 rounded-xl bg-white hover:bg-gray-50 border border-gray-300 text-xs font-bold text-gray-800 shadow-sm transition-all">
-                                📋 Copiar link
-                            </button>
-                        </div>
-
-                        <!-- Link Público pronto para Bio do Instagram -->
-                        <div class="bg-gray-50 border border-gray-200 rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                            <div>
-                                <span class="text-[10px] uppercase tracking-wider font-bold text-gray-500 block">Seu link público (ideal para a Bio do Instagram)</span>
-                                <span class="text-xs sm:text-sm font-bold text-brand-600 break-all">https://seunome.web.app/agendar/</span>
-                            </div>
-                            <span class="inline-flex items-center gap-1 text-[10px] font-bold bg-pink-50 text-pink-600 border border-pink-200 px-2.5 py-1 rounded-full shrink-0">
-                                📸 Pronto para Bio
-                            </span>
-                        </div>
-
-                        <!-- Configuração de Horários -->
-                        <div class="grid grid-cols-3 gap-2.5 text-center">
-                            <div class="bg-gray-50 border border-gray-200 rounded-xl p-2.5">
-                                <span class="text-[9px] text-gray-500 block">Duração</span>
-                                <strong class="text-xs text-gray-900">60 min</strong>
-                            </div>
-                            <div class="bg-gray-50 border border-gray-200 rounded-xl p-2.5">
-                                <span class="text-[9px] text-gray-500 block">Antecedência</span>
-                                <strong class="text-xs text-gray-900">2 horas</strong>
-                            </div>
-                            <div class="bg-gray-50 border border-gray-200 rounded-xl p-2.5">
-                                <span class="text-[9px] text-gray-500 block">Disponibilidade</span>
-                                <strong class="text-xs text-gray-900">7 dias à frente</strong>
-                            </div>
-                        </div>
-
-                        <!-- Notificação Inteligente da IA sobre Novo Paciente -->
-                        <div class="bg-gradient-to-r from-indigo-50 to-emerald-50 border border-indigo-200 rounded-2xl p-4 flex items-start gap-3">
-                            <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 text-sm font-black shadow-sm">
-                                🔔
-                            </div>
-                            <div class="flex-1">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-[11px] font-extrabold text-indigo-900">Aviso automático da IA</span>
-                                    <span class="text-[9px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">Novo pedido</span>
-                                </div>
-                                <p class="text-xs text-gray-700 mt-1 leading-relaxed">
-                                    “Você recebeu um novo pedido de consulta de <strong>Camila Alves</strong> para amanhã às <strong>14:00</strong> pelo seu link público. Deseja confirmar?”
-                                </p>
-                            </div>
-                        </div>
-                    </div>
+                <div class="text-left flex-1">
+                    <span class="text-xs text-brand-600 font-bold uppercase tracking-widest block mb-2">Agenda Online</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-gray-900 leading-tight mb-3">
+                        Link público para o próprio paciente <span class="text-brand-600">agendar sozinho.</span>
+                    </h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        Compartilhe seu link no WhatsApp ou na Bio do Instagram. Você define seus horários disponíveis e o paciente escolhe a consulta sozinho — sem troca de mensagens.
+                    </p>
                 </div>
 
-                <!-- Coluna Direita: Texto Objetivo -->
-                <div class="lg:col-span-6 order-1 lg:order-2 text-left">
-                    <span class="text-xs text-brand-600 font-bold uppercase tracking-widest block mb-3">Agenda Inteligente</span>
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 leading-tight mb-6">
-                        Link público para o próprio paciente <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-emerald-500">agendar sozinho.</span>
-                    </h2>
-                    <p class="text-base sm:text-lg text-gray-600 mb-6 leading-relaxed">
-                        Ative seu link público de agendamento com um clique e coloque na <strong>Bio do Instagram</strong> ou envie no WhatsApp. Você define seus dias e horários de atendimento, e o paciente escolhe o horário livre direto no seu site.
-                    </p>
-                    <ul class="space-y-4">
-                        <li class="flex items-start gap-3">
-                            <span class="text-brand-600 text-xl">🔗</span>
-                            <p class="text-sm text-gray-700"><strong>Link Público Personalizado:</strong> Cole no Instagram e deixe seus seguidores marcarem consulta 24h por dia.</p>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-brand-600 text-xl">⚙️</span>
-                            <p class="text-sm text-gray-700"><strong>Regras sob seu controle:</strong> Configure duração da consulta, antecedência mínima e faixas de horário por dia da semana.</p>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-brand-600 text-xl">🤖</span>
-                            <p class="text-sm text-gray-700"><strong>A IA avisa quando entra paciente novo:</strong> Sempre que surgir um novo agendamento ou paciente cadastrado, sua IA notifica você e organiza sua agenda.</p>
-                        </li>
-                    </ul>
+                <div class="w-full md:w-auto shrink-0 bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-col gap-3 min-w-[260px]">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-[10px] uppercase tracking-wider font-bold text-gray-500">Seu link público</span>
+                        <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-bold">Ativo</span>
+                    </div>
+                    <span class="text-xs font-bold text-brand-600 break-all">https://seunome.web.app/agendar/</span>
+                    <button type="button" onclick="copyBookingLink(this)" class="w-full px-4 py-2 rounded-xl bg-white hover:bg-gray-100 border border-gray-300 text-xs font-bold text-gray-800 shadow-sm transition-all">
+                        📋 Copiar link de exemplo
+                    </button>
                 </div>
 
             </div>
@@ -805,7 +645,7 @@
                             </div>
                             <div class="text-center">
                                 <span class="text-xs text-brand-600 font-bold uppercase tracking-wider block mb-1">POR APENAS:</span>
-                                <span class="text-5xl md:text-6xl text-brand-600 font-black block leading-none mb-3">R$ 149<span class="text-3xl">,90</span></span>
+                                <span class="text-5xl md:text-6xl text-brand-600 font-black block leading-none mb-3">R$ 97<span class="text-3xl">,90</span></span>
                                 <span class="text-[10px] text-gray-500 block uppercase tracking-widest mt-2">Pagamento Único • Sem Mensalidade</span>
                             </div>
                         </div>
@@ -847,29 +687,32 @@
                     <ul class="space-y-3 text-sm text-gray-700">
                         <li class="flex items-start gap-3">
                             <span class="text-brand-600 font-black mt-0.5">1.</span>
-                            <p><strong class="text-gray-900">Contato Direto:</strong> Fale com nosso suporte no WhatsApp clicando no botão abaixo.</p>
+                            <p><strong class="text-gray-900">Pagamento Único:</strong> Clique no botão abaixo para realizar o pagamento seguro de <strong>R$ 97,90</strong> pelo Mercado Pago.</p>
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="text-brand-600 font-black mt-0.5">2.</span>
-                            <p><strong class="text-gray-900">Transparência:</strong> Tire qualquer dúvida e tenha a certeza de que o software atende seu consultório.</p>
+                            <p><strong class="text-gray-900">Envio pelo WhatsApp:</strong> Após pagar, é só enviar o <strong>comprovante</strong> pelo WhatsApp, juntamente com sua <strong>logo, nome e e-mail</strong>.</p>
                         </li>
                         <li class="flex items-start gap-3">
                             <span class="text-brand-600 font-black mt-0.5">3.</span>
-                            <p><strong class="text-brand-600">Ativação Única:</strong> Pagando o valor de adesão, o software é seu. Sem mensalidades.</p>
+                            <p><strong class="text-brand-600">Liberação Rápida:</strong> Pronto! Seu sistema estará liberado e disponível em <strong>até 5 minutos</strong> após o pagamento.</p>
                         </li>
                     </ul>
                 </div>
 
-                <!-- Botão de Compras (CTA Final direcionado ao WhatsApp) -->
-                <div class="flex justify-center">
-                    <button onclick="openPixModal()" class="inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-600 text-white font-black text-lg md:text-xl py-5 px-12 rounded-2xl shadow-[0_0_40px_rgba(16,185,129,0.2)] hover:shadow-[0_0_60px_rgba(16,185,129,0.3)] hover:-translate-y-1 active:translate-y-0 transition-all w-full sm:w-auto">
-                        Eu quero meu Software AGORA!
-                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.863-9.736.001-2.599-1.01-5.048-2.85-6.892C16.638 2.131 14.2 1.12 11.62 1.12c-5.44 0-9.866 4.372-9.87 9.739 0 1.708.47 3.374 1.36 4.83l-.995 3.635 3.743-.974z"/></svg>
+                <!-- Botões de Ação (Pagamento + WhatsApp) -->
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="https://mpago.la/1spVU3h" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-600 text-white font-black text-lg md:text-xl py-5 px-10 rounded-2xl shadow-[0_0_40px_rgba(16,185,129,0.2)] hover:shadow-[0_0_60px_rgba(16,185,129,0.3)] hover:-translate-y-1 active:translate-y-0 transition-all w-full sm:w-auto">
+                        💳 Pagar Agora (R$ 97,90)
+                    </a>
+                    <button onclick="openPixModal()" class="inline-flex items-center justify-center gap-3 bg-white hover:bg-gray-50 text-gray-900 border-2 border-brand-500 font-bold text-base md:text-lg py-5 px-8 rounded-2xl hover:-translate-y-1 active:translate-y-0 transition-all w-full sm:w-auto">
+                        Enviar Comprovante
+                        <svg class="w-6 h-6 fill-current text-brand-600" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.863-9.736.001-2.599-1.01-5.048-2.85-6.892C16.638 2.131 14.2 1.12 11.62 1.12c-5.44 0-9.866 4.372-9.87 9.739 0 1.708.47 3.374 1.36 4.83l-.995 3.635 3.743-.974z"/></svg>
                     </button>
                 </div>
                 
                 <p class="text-xs text-gray-500 mt-4 flex items-center justify-center gap-2">
-                    🔒 Você falará diretamente conosco no WhatsApp, sem intermediários.
+                    🔒 Pagamento seguro via Mercado Pago • Liberação em até 5 min após envio do comprovante no WhatsApp.
                 </p>
 
             </div>
@@ -1099,139 +942,6 @@
         
         simSetColor('#c32124');simRender();
 
-        // Simulador Interativo de IA no Celular
-        const aiChatFeed = document.getElementById('ai-chat-feed');
-        const aiUserInput = document.getElementById('ai-user-input');
-        let aiBusy = false;
-
-        const aiPresetResponses = {
-            agenda: {
-                prompt: 'Acesse meu painel e me diga quem são os pacientes da minha agenda de hoje.',
-                actionTitle: '✅ Agenda consultada no painel',
-                actionLines: [
-                    '08:00 · Ana Costa (Consulta inicial)',
-                    '14:30 · Bruno Lima (Retorno nutricional)',
-                    '16:00 · Horário livre para link público'
-                ],
-                reply: 'Você tem 2 consultas confirmadas hoje. Deseja que eu envie um lembrete?'
-            },
-            dieta: {
-                prompt: 'Monte um plano alimentar de 1.800 kcal com 4 refeições para o paciente Bruno Lima.',
-                actionTitle: '✅ Plano alimentar criado no prontuário',
-                actionLines: [
-                    'Meta: 1.800 kcal · 135g Prot · 190g Carb · 55g Gord',
-                    'Café da manhã, Almoço, Lanche e Jantar preenchidos',
-                    'Status: Aguardando sua revisão para liberar'
-                ],
-                reply: 'Prontinho! Estruturei as 4 refeições no painel do Bruno Lima. Confira antes de liberar para ele.'
-            },
-            cadastrar: {
-                prompt: 'Cadastre a paciente Maria Souza, WhatsApp (11) 91234-5678, nascida em 10/03/1990.',
-                actionTitle: '✅ Cadastro salvo no sistema',
-                actionLines: [
-                    'Paciente: Maria Souza',
-                    'WhatsApp: (11) 91234-5678 · Nasc.: 10/03/1990',
-                    'Acesso do aplicativo gerado com sucesso'
-                ],
-                reply: 'Paciente Maria Souza cadastrada! Quer que eu já agende a primeira avaliação dela?'
-            }
-        };
-
-        function appendAiKey(char) {
-            if (!aiUserInput) return;
-            const current = aiUserInput.value;
-            aiUserInput.value = current.length === 0 ? char : current + char.toLowerCase();
-            aiUserInput.focus();
-        }
-
-        function backspaceAiKey() {
-            if (!aiUserInput) return;
-            aiUserInput.value = aiUserInput.value.slice(0, -1);
-            aiUserInput.focus();
-        }
-
-        function scrollAiChat() {
-            if (aiChatFeed) aiChatFeed.scrollTop = aiChatFeed.scrollHeight;
-        }
-
-        function runAiSimulation(userText, presetKey) {
-            if (aiBusy || !aiChatFeed) return;
-            aiBusy = true;
-
-            // Balão do nutricionista
-            const userBubble = document.createElement('div');
-            userBubble.className = 'flex justify-end';
-            userBubble.innerHTML = `<div class="bg-indigo-600 text-white rounded-2xl rounded-tr-sm px-3 py-2 max-w-[85%] shadow-sm leading-relaxed">${simEscape(userText)}</div>`;
-            aiChatFeed.appendChild(userBubble);
-            scrollAiChat();
-
-            // Indicador de execução da IA
-            const typingBubble = document.createElement('div');
-            typingBubble.className = 'flex items-start gap-2';
-            typingBubble.innerHTML = `
-                <div class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0 font-bold text-[10px]">IA</div>
-                <div class="bg-white border border-gray-200 rounded-2xl rounded-tl-sm px-3 py-2 text-gray-500 shadow-sm flex items-center gap-1.5">
-                    <span>Executando no seu painel</span>
-                    <span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span>
-                </div>`;
-            aiChatFeed.appendChild(typingBubble);
-            scrollAiChat();
-
-            setTimeout(() => {
-                typingBubble.remove();
-                const data = presetKey ? aiPresetResponses[presetKey] : {
-                    actionTitle: '✅ Alteração aplicada no seu painel',
-                    actionLines: [
-                        'Comando interpretado: "' + userText + '"',
-                        'Registro atualizado diretamente no sistema',
-                        'Aguardando sua conferência final'
-                    ],
-                    reply: 'Feito! Já executei sua solicitação no painel. Confira quando quiser.'
-                };
-
-                const aiResponse = document.createElement('div');
-                aiResponse.className = 'flex items-start gap-2';
-                aiResponse.innerHTML = `
-                    <div class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0 font-bold text-[10px]">IA</div>
-                    <div class="bg-white border border-gray-200 rounded-2xl rounded-tl-sm p-2.5 text-gray-700 shadow-sm max-w-[88%] space-y-2">
-                        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2 text-[10px]">
-                            <div class="font-extrabold text-emerald-800 mb-1">${simEscape(data.actionTitle)}</div>
-                            <ul class="space-y-0.5 text-emerald-900/90">
-                                ${data.actionLines.map(line => `<li>• ${simEscape(line)}</li>`).join('')}
-                            </ul>
-                        </div>
-                        <p class="leading-relaxed">${simEscape(data.reply)}</p>
-                    </div>`;
-                aiChatFeed.appendChild(aiResponse);
-                scrollAiChat();
-                aiBusy = false;
-            }, 900);
-        }
-
-        function triggerAiDemo(key) {
-            const preset = aiPresetResponses[key];
-            if (!preset) return;
-            if (aiUserInput) aiUserInput.value = '';
-            runAiSimulation(preset.prompt, key);
-        }
-
-        function handleCustomAiInput(event) {
-            if (event) event.preventDefault();
-            if (!aiUserInput) return;
-            const text = aiUserInput.value.trim();
-            if (!text) {
-                triggerAiDemo('agenda');
-                return;
-            }
-            aiUserInput.value = '';
-            const lower = text.toLowerCase();
-            let detectedKey = null;
-            if (lower.includes('agenda') || lower.includes('consulta') || lower.includes('hoje')) detectedKey = 'agenda';
-            else if (lower.includes('dieta') || lower.includes('plano') || lower.includes('kcal')) detectedKey = 'dieta';
-            else if (lower.includes('cadastr') || lower.includes('paciente')) detectedKey = 'cadastrar';
-            runAiSimulation(text, detectedKey);
-        }
-
         function copyBookingLink(btn) {
             if (navigator.clipboard) {
                 navigator.clipboard.writeText('https://seunome.web.app/agendar/').catch(() => {});
@@ -1261,7 +971,7 @@
         }
 
         function openPixModal() {
-            const message = "Olá! Vi o NutriSeuSoftware no site e gostaria de adquirir minha licença vitalícia. Como funciona?";
+            const message = "Olá! Acabei de realizar o pagamento do NutriSeuSoftware (R$ 97,90). Segue meu comprovante, logo, nome e e-mail para liberação em até 5 minutos:";
             const encodedMessage = encodeURIComponent(message);
             window.open(`https://wa.me/5593984351315?text=${encodedMessage}`, '_blank');
         }

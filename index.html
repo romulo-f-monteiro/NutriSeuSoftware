@@ -8,13 +8,37 @@
     <meta name="description" content="Tenha o seu próprio Software para Nutricionista personalizado com sua identidade visual e nome. Plataforma com Software para Acompanhamento Nutricional desenvolvido para Nutricionistas. Sem mensalidade, pagamento único!">
     <meta name="keywords" content="Software para Nutricionista, Sistema para Nutricionista, Plataforma para Nutricionistas, Software personalizado para Nutricionista, Software com a marca do nutricionista, Software para acompanhamento nutricional, Software para pacientes, Sistema de acompanhamento alimentar, Plataforma para pacientes, Software White Label para Nutricionista">
     <meta name="robots" content="index, follow">
-     
+    
     <!-- Open Graph (Facebook / LinkedIn) -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://seudominio.com.br/software-personalizado-para-nutricionista">
     <meta property="og:title" content="NutriSeuSoftware - Seu Próprio sistema para Nutricionista sem Mensalidades">
     <meta property="og:description" content="Pare de pagar mensalidades. Tenha seu próprio sistema de dieta para pacientes, personalizado com suas cores e marca.">
     
+    <!-- ===================================================================== -->
+    <!-- META PIXEL CODE - SUBSTITUA 'SEU_PIXEL_ID_AQUI' PELO ID DO SEU PIXEL  -->
+    <!-- ===================================================================== -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        
+        // TROQUE 'SEU_PIXEL_ID_AQUI' ABAIXO PELO NÚMERO DO SEU PIXEL DA META (EX: '123456789012345')
+        fbq('init', 'SEU_PIXEL_ID_AQUI');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <!-- TROQUE 'SEU_PIXEL_ID_AQUI' ABAIXO PELO NÚMERO DO SEU PIXEL DA META -->
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=SEU_PIXEL_ID_AQUI&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- ===================================================================== -->
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -51,6 +75,12 @@
             background-color: #f9fafb;
             color: #1e293b;
             overflow-x: hidden;
+        }
+        /* Compensação para o botão fixo no mobile não cobrir o conteúdo do rodapé */
+        @media (max-width: 767px) {
+            body {
+                padding-bottom: 84px;
+            }
         }
         /* Custom Smooth Transitions */
         .color-transition {
@@ -213,7 +243,6 @@
             <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
                 <a href="#plano-alimentar" class="hover:text-brand-600 transition-colors">Plano Alimentar</a>
                 <a href="#agenda-online" class="hover:text-brand-600 transition-colors">Agenda Online</a>
-                <a href="#nutrilab" class="hover:text-brand-600 transition-colors">NutriLab</a>
                 <a href="#pwa" class="hover:text-brand-600 transition-colors">Instalação</a>
                 <a href="#comparativo" class="hover:text-brand-600 transition-colors">Comparativo</a>
             </nav>
@@ -232,17 +261,34 @@
                 
                 <!-- Hero Left Copywriting -->
                 <div class="lg:col-span-6 text-left">
-                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-50 border border-brand-200 text-brand-600 font-semibold text-xs mb-6 uppercase tracking-wider animate-pulse">
-                        🔥 Projeto Exclusivo Limitado
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-50 border border-brand-200 text-brand-600 font-semibold text-xs mb-5 uppercase tracking-wider">
+                        Pagamento único • Sem mensalidade • Vitalício
                     </div>
                     
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 leading-[1.1] mb-6 tracking-tight">
-                        O <span class="bg-gradient-to-r from-brand-500 to-emerald-500 bg-clip-text text-transparent">Software</span> que leva o seu nome, sua marca e sua identidade.
+                    <h1 class="text-[2rem] sm:text-5xl lg:text-6xl font-black text-gray-900 leading-[1.15] mb-6 tracking-tight">
+                        O <span class="bg-gradient-to-r from-brand-600 to-emerald-500 bg-clip-text text-transparent">Software</span> que leva
+                        <span class="relative inline-block pb-1 mt-1">
+                            <span class="relative z-10 text-gray-900">o seu nome, sua marca <span class="whitespace-nowrap">e sua identidade.</span></span>
+                            <span class="absolute left-0 bottom-0 w-full h-1.5 bg-gradient-to-r from-brand-500 to-emerald-400 rounded-full"></span>
+                        </span>
                     </h1>
                     
-                    <p class="text-lg sm:text-xl text-gray-600 mb-8 font-light leading-relaxed">
+                    <p class="text-lg sm:text-xl text-gray-600 mb-6 font-light leading-relaxed">
                         Desenvolvido por nutricionista, pensado exclusivamente para nutricionistas. Tenha um <strong class="font-semibold text-gray-900">software personalizado</strong> totalmente adaptado ao seu nome e suas cores, sem nenhuma mensalidade ou anuidade.
                     </p>
+
+                    <!-- Destaque de Preço, CTA e Resumo da Economia no Topo -->
+                    <div class="mb-8">
+                        <p class="text-lg sm:text-xl font-extrabold text-brand-700 mb-4">
+                            Por apenas R$ 97,90 — pagamento único, sem mensalidade
+                        </p>
+                        <a href="#oferta" onclick="trackInitiateCheckout()" class="inline-flex items-center justify-center bg-brand-500 hover:bg-brand-600 text-white font-black text-lg sm:text-xl py-4 px-8 rounded-2xl shadow-lg shadow-brand-500/25 hover:-translate-y-0.5 transition-all w-full sm:w-auto">
+                            Quero meu software
+                        </a>
+                        <p class="text-xs sm:text-sm text-gray-600 mt-3 font-medium">
+                            Softwares do mercado: ~R$ 948/ano em mensalidades. Aqui: R$ 97,90 uma única vez.
+                        </p>
+                    </div>
 
                     <!-- Benefícios Rápidos Hero -->
                     <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8 text-sm">
@@ -333,182 +379,81 @@
         </div>
     </section>
 
-    <!-- NEW SECTION: PLANO ALIMENTAR INTUITIVO + FOLHA EM BRANCO COM @ -->
-    <section id="plano-alimentar" class="py-20 md:py-28 bg-white border-b border-gray-200 overflow-hidden relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-                
-                <!-- Coluna Esquerda: Texto Objetivo e Sem Redundância -->
-                <div class="lg:col-span-6 text-left">
-                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-purple-50 border border-purple-200 text-purple-700 font-bold text-xs mb-4 uppercase tracking-wider">
-                        🥗 Prescrição Ágil e Visual
-                    </div>
-                    
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 leading-tight mb-5">
-                        Plano alimentar <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-brand-500">100% intuitivo</span> — até em folha em branco.
-                    </h2>
-                    
-                    <p class="text-base sm:text-lg text-gray-600 mb-6 leading-relaxed">
-                        Monte dietas completas em minutos, sem telas complicadas, com tudo o que você precisa em um só lugar.
-                    </p>
-
-                    <div class="space-y-3">
-                        <div class="flex items-start gap-3 bg-purple-50/60 p-3.5 rounded-xl border border-purple-100">
-                            <span class="text-purple-700 text-lg mt-0.5">⚡</span>
-                            <div>
-                                <h3 class="text-sm font-bold text-gray-900">Folha em branco com atalho <span class="text-purple-700">@</span></h3>
-                                <p class="text-xs text-gray-600">Digite a dieta como em um bloco de notas: ao escrever <strong>@arroz</strong>, os alimentos do banco já aparecem e são calculados na hora.</p>
-                            </div>
+    <!-- NEW SECTION: PLANO ALIMENTAR INTUITIVO + FOLHA EM BRANCO COM @ (MINIMIZADO) -->
+    <section id="plano-alimentar" class="py-6 md:py-8 bg-white border-b border-gray-200 overflow-hidden relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="feat-body-plano" onclick="toggleFeatureSection('plano', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-purple-50 border border-purple-200 flex items-center justify-center text-2xl shrink-0">
+                            🥗
                         </div>
-                        <div class="flex items-start gap-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
-                            <span class="text-brand-600 text-lg mt-0.5">📊</span>
-                            <div>
-                                <h3 class="text-sm font-bold text-gray-900">Cálculos e gráficos automáticos</h3>
-                                <p class="text-xs text-gray-600">Círculos por refeição e gráfico da dieta com divisão exata de proteínas, carboidratos, gorduras e calorias.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
-                            <span class="text-brand-600 text-lg mt-0.5">📄</span>
-                            <div>
-                                <h3 class="text-sm font-bold text-gray-900">Opções de substituição e PDF pronto</h3>
-                                <p class="text-xs text-gray-600">Adicione <em>Opção 1, Opção 2</em>, reutilize receitas salvas e gere um PDF profissional com um clique.</p>
-                            </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700 block mb-0.5">Prescrição Ágil e Visual</span>
+                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
+                                Plano alimentar <span class="text-purple-700">100% intuitivo</span> — até em folha em branco
+                            </h2>
+                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver como funciona o texto livre com atalho @ e cálculos automáticos</p>
                         </div>
                     </div>
-                </div>
+                    <span id="feat-icon-plano" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
+                </button>
 
-                <!-- Coluna Direita: Mockup Visual fiel à interface do Plano Alimentar -->
-                <div class="lg:col-span-6 space-y-4">
-                    <!-- Card: Modo Folha em Branco com @arroz -->
-                    <div class="bg-gradient-to-br from-purple-50 to-white border border-purple-200 rounded-3xl p-5 shadow-lg">
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-extrabold text-purple-900">📝 Modo folha em branco</span>
-                            <span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full">Cálculo automático</span>
-                        </div>
-                        <div class="bg-white border border-gray-200 rounded-xl p-3.5 text-xs text-gray-700 font-medium shadow-inner">
-                            <span class="text-gray-400">Almoço: </span>
-                            <span class="bg-purple-100 text-purple-800 px-1.5 py-0.5 rounded font-bold">@arroz</span>
-                            <span class="animate-pulse text-purple-600 font-bold">|</span>
-                            <div class="mt-2.5 pt-2 border-t border-gray-100 space-y-1.5 text-[11px]">
-                                <div class="flex justify-between items-center bg-purple-50/70 px-2.5 py-1.5 rounded-lg">
-                                    <span class="font-bold text-gray-900">Arroz integral cozido · 100g</span>
-                                    <span class="text-purple-700 font-bold">124 kcal</span>
-                                </div>
-                                <div class="flex justify-between items-center px-2.5 py-1 text-gray-600">
-                                    <span>Arroz branco cozido · 100g</span>
-                                    <span>128 kcal</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <div id="feat-body-plano" class="hidden px-6 pb-8 pt-4 sm:px-8 sm:pb-10 border-t border-gray-100 bg-gray-50/40">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <!-- Coluna Esquerda: Texto Objetivo -->
+                        <div class="lg:col-span-6 text-left">
+                            <p class="text-sm sm:text-base text-gray-600 mb-5 leading-relaxed">
+                                Monte dietas completas em minutos, sem telas complicadas, com tudo o que você precisa em um só lugar.
+                            </p>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- NEW SECTION: AGENDA ONLINE (RESUMIDA E OBJETIVA) -->
-    <section id="agenda-online" class="py-16 md:py-24 bg-[#f8f9fa] border-b border-gray-200 overflow-hidden relative">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white border border-gray-200 rounded-3xl p-6 sm:p-10 shadow-lg flex flex-col md:flex-row items-center justify-between gap-8">
-                
-                <div class="text-left flex-1">
-                    <span class="text-xs text-brand-600 font-bold uppercase tracking-widest block mb-2">Agenda Online</span>
-                    <h2 class="text-2xl sm:text-3xl font-black text-gray-900 leading-tight mb-3">
-                        Link público para o próprio paciente <span class="text-brand-600">agendar sozinho.</span>
-                    </h2>
-                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                        Compartilhe seu link no WhatsApp ou na Bio do Instagram. Você define seus horários disponíveis e o paciente escolhe a consulta sozinho — sem troca de mensagens.
-                    </p>
-                </div>
-
-                <div class="w-full md:w-auto shrink-0 bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-col gap-3 min-w-[260px]">
-                    <div class="flex items-center justify-between gap-2">
-                        <span class="text-[10px] uppercase tracking-wider font-bold text-gray-500">Seu link público</span>
-                        <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-bold">Ativo</span>
-                    </div>
-                    <span class="text-xs font-bold text-brand-600 break-all">https://seunome.web.app/agendar/</span>
-                    <button type="button" onclick="copyBookingLink(this)" class="w-full px-4 py-2 rounded-xl bg-white hover:bg-gray-100 border border-gray-300 text-xs font-bold text-gray-800 shadow-sm transition-all">
-                        📋 Copiar link de exemplo
-                    </button>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- NEW SECTION: INSTALAÇÃO PWA -->
-    <section id="pwa" class="py-20 md:py-28 bg-white border-b border-gray-200 overflow-hidden relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                <div class="text-left">
-                    <span class="text-xs text-brand-600 font-bold uppercase tracking-widest block mb-3">Tecnologia PWA</span>
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 leading-tight mb-6">
-                        O paciente instala o seu App Web com <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-emerald-500">apenas 1 clique.</span>
-                    </h2>
-                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
-                        Esqueça a burocracia das lojas de aplicativos! Com a tecnologia PWA (Progressive Web App), você envia o link exclusivo do seu software diretamente no WhatsApp do paciente.
-                    </p>
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-start gap-3">
-                            <span class="text-brand-500 text-xl">🔗</span>
-                            <p class="text-sm text-gray-700"><strong>Link Exclusivo:</strong> O paciente clica no link enviado por você.</p>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-brand-500 text-xl">📥</span>
-                            <p class="text-sm text-gray-700"><strong>Aviso Inteligente:</strong> Um botão de "Adicionar à Tela de Início" aparece na hora.</p>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-brand-500 text-xl">📱</span>
-                            <p class="text-sm text-gray-700"><strong>Sua Logo no Celular:</strong> O aplicativo fica salvo na área de trabalho do paciente com a <strong>SUA LOGO</strong> e o seu nome!</p>
-                        </li>
-                    </ul>
-                </div>
-                
-                <div class="relative flex justify-center items-center">
-                    <!-- Decorativo bg -->
-                    <div class="absolute w-80 h-80 bg-brand-100 rounded-full blur-3xl opacity-50 -z-10"></div>
-                    
-                    <!-- Celular Visual -->
-                    <div class="w-64 h-[500px] bg-gray-900 rounded-[2.5rem] border-[10px] border-gray-900 relative shadow-2xl overflow-hidden flex flex-col">
-                        <div class="absolute top-0 inset-x-0 h-6 bg-gray-900 rounded-b-2xl z-20 w-32 mx-auto"></div>
-                        <div class="flex-1 bg-gray-50 w-full relative overflow-hidden">
-                            <!-- Fundo simulando a tela de inicio do celular -->
-                            <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBvcGFjaXR5PSIwLjEiPjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjY2JkNWUxIi8+PC9zdmc+')] bg-cover"></div>
-                            
-                            <!-- Apps ficticios -->
-                            <div class="grid grid-cols-4 gap-4 p-6 pt-12 relative z-10">
-                                <div class="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">💬</span></div>
-                                <div class="w-10 h-10 bg-red-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">▶️</span></div>
-                                <div class="w-10 h-10 bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">📷</span></div>
-                                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">🏦</span></div>
-                                <div class="w-10 h-10 bg-blue-400 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">☀️</span></div>
-                                <div class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">✉️</span></div>
-                            </div>
-                            
-                            <!-- O PWA App instalado animação -->
-                            <div class="absolute bottom-40 inset-x-0 flex justify-center z-20 w-full px-4">
-                                <div class="pwa-pulse flex flex-col items-center">
-                                    <div class="w-14 h-14 bg-brand-500 rounded-2xl shadow-lg flex items-center justify-center border-2 border-white mx-auto">
-                                        <span class="text-white font-black text-xl">N</span>
-                                    </div>
-                                    <span id="pwa-app-name" class="text-[10px] font-bold text-gray-800 mt-2 bg-white/70 px-2 py-0.5 rounded-full backdrop-blur-sm shadow-sm whitespace-nowrap overflow-hidden text-ellipsis max-w-full text-center">Nutri (Seu Nome)</span>
-                                </div>
-                            </div>
-                            
-                            <!-- Botão Flutuante de Adicionar -->
-                            <div class="absolute bottom-0 inset-x-0 bg-white p-4 rounded-t-3xl shadow-[0_-10px_20px_rgba(0,0,0,0.1)] z-30 transform transition-transform">
-                                <div class="w-10 h-1 bg-gray-300 rounded-full mx-auto mb-3"></div>
-                                <div class="flex items-center gap-3 mb-4">
-                                    <div class="w-10 h-10 bg-brand-500 rounded-xl flex items-center justify-center shrink-0">
-                                        <span class="text-white font-bold">N</span>
-                                    </div>
+                            <div class="space-y-3">
+                                <div class="flex items-start gap-3 bg-purple-50/70 p-3.5 rounded-xl border border-purple-100">
+                                    <span class="text-purple-700 text-lg mt-0.5">⚡</span>
                                     <div>
-                                        <h4 class="text-xs font-bold text-gray-900">Adicionar à tela de início</h4>
-                                        <p class="text-[9px] text-gray-500">Tenha acesso rápido ao seu plano.</p>
+                                        <h3 class="text-sm font-bold text-gray-900">Folha em branco com atalho <span class="text-purple-700">@</span></h3>
+                                        <p class="text-xs text-gray-600">Digite a dieta como em um bloco de notas: ao escrever <strong>@arroz</strong>, os alimentos do banco já aparecem e são calculados na hora.</p>
                                     </div>
                                 </div>
-                                <button class="w-full bg-brand-500 text-white text-[11px] font-bold py-2.5 rounded-lg">Instalar App Web</button>
+                                <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-gray-200">
+                                    <span class="text-brand-600 text-lg mt-0.5">📊</span>
+                                    <div>
+                                        <h3 class="text-sm font-bold text-gray-900">Cálculos e gráficos automáticos</h3>
+                                        <p class="text-xs text-gray-600">Círculos por refeição e gráfico da dieta com divisão exata de proteínas, carboidratos, gorduras e calorias.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-gray-200">
+                                    <span class="text-brand-600 text-lg mt-0.5">📄</span>
+                                    <div>
+                                        <h3 class="text-sm font-bold text-gray-900">Opções de substituição e PDF pronto</h3>
+                                        <p class="text-xs text-gray-600">Adicione <em>Opção 1, Opção 2</em>, reutilize receitas salvas e gere um PDF profissional com um clique.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Coluna Direita: Mockup Visual -->
+                        <div class="lg:col-span-6 space-y-4">
+                            <div class="bg-gradient-to-br from-purple-50 to-white border border-purple-200 rounded-3xl p-5 shadow-md">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-xs font-extrabold text-purple-900">📝 Modo folha em branco</span>
+                                    <span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full">Cálculo automático</span>
+                                </div>
+                                <div class="bg-white border border-gray-200 rounded-xl p-3.5 text-xs text-gray-700 font-medium shadow-inner">
+                                    <span class="text-gray-400">Almoço: </span>
+                                    <span class="bg-purple-100 text-purple-800 px-1.5 py-0.5 rounded font-bold">@arroz</span>
+                                    <span class="animate-pulse text-purple-600 font-bold">|</span>
+                                    <div class="mt-2.5 pt-2 border-t border-gray-100 space-y-1.5 text-[11px]">
+                                        <div class="flex justify-between items-center bg-purple-50/70 px-2.5 py-1.5 rounded-lg">
+                                            <span class="font-bold text-gray-900">Arroz integral cozido · 100g</span>
+                                            <span class="text-purple-700 font-bold">124 kcal</span>
+                                        </div>
+                                        <div class="flex justify-between items-center px-2.5 py-1 text-gray-600">
+                                            <span>Arroz branco cozido · 100g</span>
+                                            <span>128 kcal</span>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -517,76 +462,219 @@
         </div>
     </section>
 
-    <!-- NEW SECTION: NUTRILAB -->
-    <section id="nutrilab" class="py-20 md:py-28 bg-[#f8f9fa] border-b border-gray-200">
+    <!-- NEW SECTION: AGENDA ONLINE (MINIMIZADO) -->
+    <section id="agenda-online" class="py-6 md:py-8 bg-[#f8f9fa] border-b border-gray-200 overflow-hidden relative">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-10">
-                <div class="inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-full bg-emerald-100 text-emerald-700 font-bold text-xs mb-4 uppercase tracking-wider">
-                    📚 Área Exclusiva
-                </div>
-                <h2 class="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight">
-                    NutriLab: Conhecimento que transforma sua prática
-                </h2>
-                <p class="text-sm sm:text-base text-gray-600 mt-4">
-                    Dentro do seu painel profissional, você tem acesso ao <strong>NutriLab</strong>. Um portal com <strong>dezenas de minicursos e aulas práticas exclusivas</strong> para você, nutricionista, se atualizar constantemente.
-                </p>
-            </div>
+            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="feat-body-agenda" onclick="toggleFeatureSection('agenda', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-brand-50 border border-brand-200 flex items-center justify-center text-2xl shrink-0">
+                            📅
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600 block mb-0.5">Agenda Online</span>
+                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
+                                Link público para o próprio paciente <span class="text-brand-600">agendar sozinho</span>
+                            </h2>
+                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver como funciona o agendamento automático pelo WhatsApp ou Bio</p>
+                        </div>
+                    </div>
+                    <span id="feat-icon-agenda" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
+                </button>
 
-            <!-- NutriLab Compact List -->
-            <div class="bg-white border border-gray-200 rounded-2xl p-4 sm:p-6 shadow-sm">
-                <h3 class="text-sm font-bold text-gray-900 mb-4 border-b border-gray-100 pb-3">Alguns dos minicursos disponíveis:</h3>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <!-- Item 1 -->
-                    <div class="flex items-center gap-4 p-3 hover:bg-gray-50 rounded-xl transition-colors border border-transparent hover:border-gray-100">
-                        <div class="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0 text-2xl">🧮</div>
-                        <div>
-                            <h4 class="font-bold text-gray-900 text-sm leading-tight">Cálculo de Necessidades Nutricionais</h4>
-                            <p class="text-xs text-gray-500 mt-1">Aprenda o passo a passo para calcular GET e TMB de forma objetiva.</p>
+                <div id="feat-body-agenda" class="hidden px-6 pb-8 pt-4 sm:px-8 sm:pb-10 border-t border-gray-100 bg-gray-50/40">
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                        <div class="text-left flex-1">
+                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                                Compartilhe seu link no WhatsApp ou na Bio do Instagram. Você define seus horários disponíveis e o paciente escolhe a consulta sozinho — sem troca de mensagens.
+                            </p>
+                        </div>
+
+                        <div class="w-full md:w-auto shrink-0 bg-white border border-gray-200 rounded-2xl p-4 flex flex-col gap-3 min-w-[260px] shadow-sm">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-[10px] uppercase tracking-wider font-bold text-gray-500">Seu link público</span>
+                                <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-bold">Ativo</span>
+                            </div>
+                            <span class="text-xs font-bold text-brand-600 break-all">https://seunome.web.app/agendar/</span>
+                            <button type="button" onclick="copyBookingLink(this)" class="w-full px-4 py-2 rounded-xl bg-gray-50 hover:bg-gray-100 border border-gray-300 text-xs font-bold text-gray-800 shadow-sm transition-all">
+                                📋 Copiar link de exemplo
+                            </button>
                         </div>
                     </div>
-                    <!-- Item 2 -->
-                    <div class="flex items-center gap-4 p-3 hover:bg-gray-50 rounded-xl transition-colors border border-transparent hover:border-gray-100">
-                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center shrink-0 text-2xl">📈</div>
-                        <div>
-                            <h4 class="font-bold text-gray-900 text-sm leading-tight">Dados Oficiais de Nutrição no Brasil</h4>
-                            <p class="text-xs text-gray-500 mt-1">Como utilizar os painéis do Governo Federal para embasar sua clínica.</p>
-                        </div>
-                    </div>
-                    <!-- Item 3 -->
-                    <div class="flex items-center gap-4 p-3 hover:bg-gray-50 rounded-xl transition-colors border border-transparent hover:border-gray-100">
-                        <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center shrink-0 text-2xl">⚖️</div>
-                        <div>
-                            <h4 class="font-bold text-gray-900 text-sm leading-tight">Obesidade Clínica e Pré-Clínica</h4>
-                            <p class="text-xs text-gray-500 mt-1">Entenda a nova classificação e suas implicações práticas para a avaliação.</p>
-                        </div>
-                    </div>
-                    <!-- Item 4 -->
-                    <div class="flex items-center gap-4 p-3 hover:bg-gray-50 rounded-xl transition-colors border border-transparent hover:border-gray-100">
-                        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center shrink-0 text-2xl">🏃‍♂️</div>
-                        <div>
-                            <h4 class="font-bold text-gray-900 text-sm leading-tight">Avaliação do Gasto Energético</h4>
-                            <p class="text-xs text-gray-500 mt-1">Conheça métodos objetivos e subjetivos aplicados ao esporte.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="mt-4 pt-4 border-t border-gray-100 text-center">
-                    <span class="text-xs text-brand-600 font-bold">E dezenas de outros conteúdos rápidos liberados sem custos adicionais!</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SECTION 6: RESUMO DE TESTE -->
-    <section id="testar" class="py-12 bg-white border-b border-gray-200 relative">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6">
-            <div class="bg-brand-50 border border-brand-200 rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left shadow-sm">
-                <div>
-                    <h3 class="text-lg font-black text-gray-900 mb-1">Quer testar a usabilidade agora?</h3>
-                    <p class="text-sm text-gray-600">Acesse nossa plataforma demonstrativa do paciente. Use o e-mail: <strong class="text-brand-600">teste@gmail.com</strong></p>
+    <!-- NEW SECTION: INSTALAÇÃO PWA (MINIMIZADO) -->
+    <section id="pwa" class="py-6 md:py-8 bg-white border-b border-gray-200 overflow-hidden relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="feat-body-pwa" onclick="toggleFeatureSection('pwa', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl shrink-0">
+                            📱
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600 block mb-0.5">Tecnologia PWA</span>
+                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
+                                O paciente instala o seu App Web com <span class="text-brand-600">apenas 1 clique</span>
+                            </h2>
+                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver como o ícone com a sua logo fica na tela inicial do celular do paciente</p>
+                        </div>
+                    </div>
+                    <span id="feat-icon-pwa" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
+                </button>
+
+                <div id="feat-body-pwa" class="hidden px-6 pb-8 pt-6 sm:px-8 sm:pb-10 border-t border-gray-100 bg-gray-50/40">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div class="text-left">
+                            <p class="text-base text-gray-600 mb-6 leading-relaxed">
+                                Esqueça a burocracia das lojas de aplicativos! Com a tecnologia PWA (Progressive Web App), você envia o link exclusivo do seu software diretamente no WhatsApp do paciente.
+                            </p>
+                            <ul class="space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-500 text-xl">🔗</span>
+                                    <p class="text-sm text-gray-700"><strong>Link Exclusivo:</strong> O paciente clica no link enviado por você.</p>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-500 text-xl">📥</span>
+                                    <p class="text-sm text-gray-700"><strong>Aviso Inteligente:</strong> Um botão de "Adicionar à Tela de Início" aparece na hora.</p>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="text-brand-500 text-xl">📱</span>
+                                    <p class="text-sm text-gray-700"><strong>Sua Logo no Celular:</strong> O aplicativo fica salvo na área de trabalho do paciente com a <strong>SUA LOGO</strong> e o seu nome!</p>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="relative flex justify-center items-center">
+                            <div class="absolute w-72 h-72 bg-brand-100 rounded-full blur-3xl opacity-50 -z-10"></div>
+                            
+                            <!-- Celular Visual -->
+                            <div class="w-64 h-[480px] bg-gray-900 rounded-[2.5rem] border-[10px] border-gray-900 relative shadow-2xl overflow-hidden flex flex-col">
+                                <div class="absolute top-0 inset-x-0 h-6 bg-gray-900 rounded-b-2xl z-20 w-32 mx-auto"></div>
+                                <div class="flex-1 bg-gray-50 w-full relative overflow-hidden">
+                                    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBvcGFjaXR5PSIwLjEiPjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjY2JkNWUxIi8+PC9zdmc+')] bg-cover"></div>
+                                    
+                                    <!-- Apps ficticios -->
+                                    <div class="grid grid-cols-4 gap-4 p-6 pt-12 relative z-10">
+                                        <div class="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">💬</span></div>
+                                        <div class="w-10 h-10 bg-red-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">▶️</span></div>
+                                        <div class="w-10 h-10 bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">📷</span></div>
+                                        <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">🏦</span></div>
+                                        <div class="w-10 h-10 bg-blue-400 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">☀️</span></div>
+                                        <div class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">✉️</span></div>
+                                    </div>
+                                    
+                                    <!-- O PWA App instalado animação -->
+                                    <div class="absolute bottom-36 inset-x-0 flex justify-center z-20 w-full px-4">
+                                        <div class="pwa-pulse flex flex-col items-center">
+                                            <div class="w-14 h-14 bg-brand-500 rounded-2xl shadow-lg flex items-center justify-center border-2 border-white mx-auto">
+                                                <span class="text-white font-black text-xl">N</span>
+                                            </div>
+                                            <span id="pwa-app-name" class="text-[10px] font-bold text-gray-800 mt-2 bg-white/70 px-2 py-0.5 rounded-full backdrop-blur-sm shadow-sm whitespace-nowrap overflow-hidden text-ellipsis max-w-full text-center">Nutri (Seu Nome)</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Botão Flutuante de Adicionar -->
+                                    <div class="absolute bottom-0 inset-x-0 bg-white p-4 rounded-t-3xl shadow-[0_-10px_20px_rgba(0,0,0,0.1)] z-30 transform transition-transform">
+                                        <div class="w-10 h-1 bg-gray-300 rounded-full mx-auto mb-3"></div>
+                                        <div class="flex items-center gap-3 mb-3">
+                                            <div class="w-10 h-10 bg-brand-500 rounded-xl flex items-center justify-center shrink-0">
+                                                <span class="text-white font-bold">N</span>
+                                            </div>
+                                            <div>
+                                                <h4 class="text-xs font-bold text-gray-900">Adicionar à tela de início</h4>
+                                                <p class="text-[9px] text-gray-500">Tenha acesso rápido ao seu plano.</p>
+                                            </div>
+                                        </div>
+                                        <button class="w-full bg-brand-500 text-white text-[11px] font-bold py-2.5 rounded-lg">Instalar App Web</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <a href="https://nutri-platform-romulo.web.app/" target="_blank" class="shrink-0 bg-brand-500 hover:bg-brand-600 text-white font-bold text-sm py-3 px-6 rounded-xl transition-all shadow-md">
-                    Testar na Prática
-                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: MAIS DE 30 FUNÇÕES NO SISTEMA (MINIMIZADO / EXPANSÍVEL) -->
+    <section id="funcionalidades" class="py-6 md:py-8 bg-[#f8f9fa] border-b border-gray-200 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
+                <button type="button" aria-expanded="false" aria-controls="feat-body-mais30" onclick="toggleFeatureSection('mais30', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-brand-50 border border-brand-200 flex items-center justify-center text-2xl shrink-0">
+                            🚀
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600 block mb-0.5">Ecossistema Completo</span>
+                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
+                                Dentre essas, são <span class="text-brand-600">mais de 30 funções</span> dentro do sistema
+                            </h2>
+                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver os módulos clínicos, especializados e de gestão inclusos</p>
+                        </div>
+                    </div>
+                    <span id="feat-icon-mais30" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
+                </button>
+
+                <div id="feat-body-mais30" class="hidden px-6 pb-8 pt-5 sm:px-8 sm:pb-10 border-t border-gray-100 bg-brand-50/40">
+                    <p class="text-sm sm:text-base text-gray-600 mb-6">
+                        Tudo o que você precisa para gerenciar seu consultório e encantar seus pacientes em um único lugar, sem precisar contratar ferramentas separadas:
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
+                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
+                            <span class="text-xl shrink-0">📅</span>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-sm">Agendamento Inteligente</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Controle de horários, retornos e link público para o paciente marcar.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
+                            <span class="text-xl shrink-0">📋</span>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-sm">Histórico de Consultas</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Linha do tempo completa com anamneses, evoluções, exames e anotações.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
+                            <span class="text-xl shrink-0">🤰</span>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-sm">Atendimento Especializado</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Protocolos e cálculos adaptados para gestantes, crianças, esportivo e clínico.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
+                            <span class="text-xl shrink-0">🥗</span>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-sm">Banco de Alimentos Completo</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Tabelas oficiais (TACO, TBCA, etc.) e cadastro livre de alimentos e receitas.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
+                            <span class="text-xl shrink-0">📏</span>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-sm">Composição Corporal</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Protocolos de dobras cutâneas, bioimpedância, perímetros e gráficos visuais.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
+                            <span class="text-xl shrink-0">✨</span>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-sm">E muito mais...</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Suplementação, recibos, atestados, lista de compras, diário e HELP Nutri!.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -746,7 +834,7 @@
 
                 <!-- Botões de Ação (Pagamento + WhatsApp) -->
                 <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                    <a href="https://mpago.la/1spVU3h" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-600 text-white font-black text-lg md:text-xl py-5 px-10 rounded-2xl shadow-[0_0_40px_rgba(16,185,129,0.2)] hover:shadow-[0_0_60px_rgba(16,185,129,0.3)] hover:-translate-y-1 active:translate-y-0 transition-all w-full sm:w-auto">
+                    <a href="https://mpago.la/1spVU3h" target="_blank" rel="noopener noreferrer" onclick="trackInitiateCheckout()" class="inline-flex items-center justify-center gap-3 bg-brand-500 hover:bg-brand-600 text-white font-black text-lg md:text-xl py-5 px-10 rounded-2xl shadow-[0_0_40px_rgba(16,185,129,0.2)] hover:shadow-[0_0_60px_rgba(16,185,129,0.3)] hover:-translate-y-1 active:translate-y-0 transition-all w-full sm:w-auto">
                         💳 Pagar Agora (R$ 97,90)
                     </a>
                     <button onclick="openPixModal()" class="inline-flex items-center justify-center gap-3 bg-white hover:bg-gray-50 text-gray-900 border-2 border-brand-500 font-bold text-base md:text-lg py-5 px-8 rounded-2xl hover:-translate-y-1 active:translate-y-0 transition-all w-full sm:w-auto">
@@ -775,31 +863,31 @@
 
             <div class="space-y-4">
                 <div class="border border-gray-200 rounded-xl overflow-hidden bg-gray-50">
-                    <button class="w-full text-left p-6 font-bold text-gray-900 flex justify-between items-center hover:bg-gray-100 focus:outline-none" onclick="toggleFaq(1)">
+                    <button type="button" aria-expanded="false" aria-controls="faq-ans-1" class="w-full text-left p-6 font-bold text-gray-900 flex justify-between items-center gap-4 hover:bg-gray-100 focus:outline-none cursor-pointer" onclick="toggleFaq(1, this)">
                         <span>O software é realmente meu? Tem mensalidade?</span>
-                        <span id="faq-icon-1" class="text-brand-500 transition-transform font-bold text-xl">+</span>
+                        <span id="faq-icon-1" class="text-brand-500 transition-transform font-bold text-xl shrink-0">+</span>
                     </button>
-                    <div id="faq-ans-1" class="hidden p-6 pt-0 border-t border-gray-200 text-sm text-gray-600 leading-relaxed">
+                    <div id="faq-ans-1" class="hidden p-6 pt-4 border-t border-gray-200 text-sm text-gray-600 leading-relaxed">
                         Sim, 100%! O sistema é licenciado para você de forma vitalícia e não possui nenhum tipo de mensalidade. O pagamento da adesão é único. Ele rodará com o seu nome e suas cores definidos.
                     </div>
                 </div>
 
                 <div class="border border-gray-200 rounded-xl overflow-hidden bg-gray-50">
-                    <button class="w-full text-left p-6 font-bold text-gray-900 flex justify-between items-center hover:bg-gray-100 focus:outline-none" onclick="toggleFaq(2)">
+                    <button type="button" aria-expanded="false" aria-controls="faq-ans-2" class="w-full text-left p-6 font-bold text-gray-900 flex justify-between items-center gap-4 hover:bg-gray-100 focus:outline-none cursor-pointer" onclick="toggleFaq(2, this)">
                         <span>Consigo mudar as cores e o nome visível?</span>
-                        <span id="faq-icon-2" class="text-brand-500 transition-transform font-bold text-xl">+</span>
+                        <span id="faq-icon-2" class="text-brand-500 transition-transform font-bold text-xl shrink-0">+</span>
                     </button>
-                    <div id="faq-ans-2" class="hidden p-6 pt-0 border-t border-gray-200 text-sm text-gray-600 leading-relaxed">
+                    <div id="faq-ans-2" class="hidden p-6 pt-4 border-t border-gray-200 text-sm text-gray-600 leading-relaxed">
                         Com certeza. No momento da configuração, o sistema é ajustado com seu nome profissional de preferência, rubrica e a paleta de cores institucional que melhor representa o seu consultório.
                     </div>
                 </div>
 
                 <div class="border border-gray-200 rounded-xl overflow-hidden bg-gray-50">
-                    <button class="w-full text-left p-6 font-bold text-gray-900 flex justify-between items-center hover:bg-gray-100 focus:outline-none" onclick="toggleFaq(3)">
+                    <button type="button" aria-expanded="false" aria-controls="faq-ans-3" class="w-full text-left p-6 font-bold text-gray-900 flex justify-between items-center gap-4 hover:bg-gray-100 focus:outline-none cursor-pointer" onclick="toggleFaq(3, this)">
                         <span>Preciso saber programar ou mexer com TI?</span>
-                        <span id="faq-icon-3" class="text-brand-500 transition-transform font-bold text-xl">+</span>
+                        <span id="faq-icon-3" class="text-brand-500 transition-transform font-bold text-xl shrink-0">+</span>
                     </button>
-                    <div id="faq-ans-3" class="hidden p-6 pt-0 border-t border-gray-200 text-sm text-gray-600 leading-relaxed">
+                    <div id="faq-ans-3" class="hidden p-6 pt-4 border-t border-gray-200 text-sm text-gray-600 leading-relaxed">
                         De forma alguma! Você não mexe em uma única linha de código. Entregamos a plataforma prontinha, configurada e explicamos como funciona no seu uso diário clínico.
                     </div>
                 </div>
@@ -837,7 +925,7 @@
                 <div>
                     <span class="text-xs text-gray-500 uppercase tracking-wider block mb-1">Contato Suporte</span>
                     <a href="mailto:suporte@nutriseusoftware.com.br" class="text-gray-600 hover:text-brand-600 block transition-colors">suporte@nutriseusoftware.com.br</a>
-                    <a href="https://wa.me/5593984351315" target="_blank" class="text-gray-600 hover:text-brand-600 block transition-colors">WhatsApp: (93) 98435-1315</a>
+                    <a href="https://wa.me/5593984351315" target="_blank" onclick="trackContact()" class="text-gray-600 hover:text-brand-600 block transition-colors">WhatsApp: (93) 98435-1315</a>
                 </div>
             </div>
 
@@ -848,8 +936,31 @@
         </div>
     </footer>
 
+    <!-- BOTÃO FIXO NO CELULAR (MOBILE STICKY CTA) -->
+    <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
+        <a href="#oferta" onclick="trackInitiateCheckout()" class="flex items-center justify-center w-full bg-brand-500 hover:bg-brand-600 active:bg-brand-700 text-white font-black text-sm py-3.5 px-4 rounded-xl shadow-md">
+            R$ 97,90 vitalício — Quero o meu
+        </a>
+    </div>
+
     <!-- INTERACTIVE JAVASCRIPT LOGIC -->
     <script>
+        // Funções de Rastreamento do Meta Pixel
+        function trackInitiateCheckout() {
+            if (typeof fbq === 'function') {
+                fbq('track', 'InitiateCheckout', {
+                    value: 97.90,
+                    currency: 'BRL'
+                });
+            }
+        }
+
+        function trackContact() {
+            if (typeof fbq === 'function') {
+                fbq('track', 'Contact');
+            }
+        }
+
         // Demonstração independente: não realiza login, consultas ou gravação de dados.
         const simRoot = document.getElementById('simulador');
         const simPhone = document.getElementById('sim-phone-screen');
@@ -1000,7 +1111,8 @@
             }
         });
         
-        simSetColor('#e6ae00');simRender();
+        simSetColor('#e6ae00');
+        simRender();
 
         function copyBookingLink(btn) {
             if (navigator.clipboard) {
@@ -1015,22 +1127,48 @@
             }, 2000);
         }
 
-        function toggleFaq(index) {
+        function toggleFeatureSection(key, btnEl) {
+            const body = document.getElementById(`feat-body-${key}`);
+            const icon = document.getElementById(`feat-icon-${key}`);
+            if (!body || !icon) return;
+
+            const isHidden = body.classList.contains('hidden');
+            if (isHidden) {
+                body.classList.remove('hidden');
+                icon.textContent = "−";
+                icon.classList.add('bg-brand-500', 'text-white');
+                icon.classList.remove('bg-gray-100', 'text-gray-700');
+                if (btnEl) btnEl.setAttribute('aria-expanded', 'true');
+            } else {
+                body.classList.add('hidden');
+                icon.textContent = "+";
+                icon.classList.remove('bg-brand-500', 'text-white');
+                icon.classList.add('bg-gray-100', 'text-gray-700');
+                if (btnEl) btnEl.setAttribute('aria-expanded', 'false');
+            }
+        }
+
+        function toggleFaq(index, btnEl) {
             const ans = document.getElementById(`faq-ans-${index}`);
             const icon = document.getElementById(`faq-icon-${index}`);
+            if (!ans || !icon) return;
             
-            if (ans.classList.contains('hidden')) {
+            const isHidden = ans.classList.contains('hidden');
+            if (isHidden) {
                 ans.classList.remove('hidden');
-                icon.innerText = "−";
+                icon.textContent = "−";
                 icon.classList.add('text-brand-500');
+                if (btnEl) btnEl.setAttribute('aria-expanded', 'true');
             } else {
                 ans.classList.add('hidden');
-                icon.innerText = "+";
+                icon.textContent = "+";
                 icon.classList.remove('text-brand-500');
+                if (btnEl) btnEl.setAttribute('aria-expanded', 'false');
             }
         }
 
         function openPixModal() {
+            trackContact();
             const message = "Olá! Acabei de realizar o pagamento do NutriSeuSoftware (R$ 97,90). Segue meu comprovante, logo, nome e e-mail para liberação em até 5 minutos:";
             const encodedMessage = encodeURIComponent(message);
             window.open(`https://wa.me/5593984351315?text=${encodedMessage}`, '_blank');

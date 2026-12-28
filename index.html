@@ -82,12 +82,9 @@
                 padding-bottom: 84px;
             }
         }
-        /* Custom Smooth Transitions */
         .color-transition {
             transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease;
         }
-        
-        /* Hide scrollbar for carousel but allow scrolling */
         .no-scrollbar::-webkit-scrollbar {
             display: none;
         }
@@ -96,123 +93,122 @@
             scrollbar-width: none;
         }
 
-/* Simulador white label: escopo isolado para não interferir no restante do site. */
-#simulador { --sim-accent:#c32124; --sim-soft:#f9e9e9; --sim-dark:#90191b; width: 100%; max-width: 100%; }
-#simulador button { cursor:pointer; }
-#simulador button:focus-visible,#simulador input:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
-.sim-colors,.sim-switch{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
-.sim-swatch{width:32px;height:32px;border-radius:100%;background:var(--swatch);border:3px solid white;box-shadow:0 0 0 1px #dbe1e8;transition:transform .2s,box-shadow .2s}
-.sim-swatch:hover{transform:scale(1.1)}.sim-swatch.active{box-shadow:0 0 0 2px var(--sim-accent);transform:scale(1.08)}
-.sim-switch{margin-top:17px;gap:5px;background:#e9edf3;padding:4px;border-radius:14px;width:fit-content;margin-left:auto;margin-right:auto}
-.sim-switch button{padding:9px 11px;font-size:11px;font-weight:800;border-radius:11px;color:#64748b;transition:all .2s}
-.sim-switch button.active{color:var(--sim-dark);background:#fff;box-shadow:0 2px 8px #0f172a18}
-.sim-name-label{font-size:10px;letter-spacing:.04em;font-weight:700;color:#64748b;display:block;margin:13px 0 5px}
-.sim-name{width:min(240px,100%);border:1px solid #d7dee8;border-radius:10px;background:white;text-align:center;font-size:12px;padding:8px;color:#1e293b}
-.sim-device-wrap{width:100%;display:flex;justify-content:center;min-height:475px;align-items:flex-start; margin-top: 15px;}
-.sim-phone{width:275px;height:525px;flex-shrink:0;border:9px solid #222e3e;border-radius:39px;box-shadow:0 26px 50px #0f172a25;background:#222e3e;position:relative;overflow:hidden}
-.sim-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);height:18px;width:98px;background:#222e3e;border-radius:0 0 15px 15px;z-index:4}
-.sim-phone-screen{height:100%;overflow-y:auto;scrollbar-width:none;background:#fff8f8;color:#111827}.sim-phone-screen::-webkit-scrollbar{display:none}
+        /* Simulador white label: escopo isolado para não interferir no restante do site. */
+        #simulador { --sim-accent:#c32124; --sim-soft:#f9e9e9; --sim-dark:#90191b; width: 100%; max-width: 100%; }
+        #simulador button { cursor:pointer; }
+        #simulador button:focus-visible,#simulador input:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+        .sim-colors,.sim-switch{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+        .sim-swatch{width:32px;height:32px;border-radius:100%;background:var(--swatch);border:3px solid white;box-shadow:0 0 0 1px #dbe1e8;transition:transform .2s,box-shadow .2s}
+        .sim-swatch:hover{transform:scale(1.1)}.sim-swatch.active{box-shadow:0 0 0 2px var(--sim-accent);transform:scale(1.08)}
+        .sim-switch{margin-top:14px;gap:5px;background:#e9edf3;padding:4px;border-radius:14px;width:fit-content;margin-left:auto;margin-right:auto}
+        .sim-switch button{padding:9px 11px;font-size:11px;font-weight:800;border-radius:11px;color:#64748b;transition:all .2s}
+        .sim-switch button.active{color:var(--sim-dark);background:#fff;box-shadow:0 2px 8px #0f172a18}
+        .sim-name-label{font-size:10px;letter-spacing:.04em;font-weight:700;color:#64748b;display:block;margin:11px 0 5px}
+        .sim-name{width:min(240px,100%);border:1px solid #d7dee8;border-radius:10px;background:white;text-align:center;font-size:12px;padding:8px;color:#1e293b}
+        .sim-device-wrap{width:100%;display:flex;justify-content:center;min-height:475px;align-items:flex-start; margin-top: 15px;}
+        .sim-phone{width:275px;height:525px;flex-shrink:0;border:9px solid #222e3e;border-radius:39px;box-shadow:0 26px 50px #0f172a25;background:#222e3e;position:relative;overflow:hidden}
+        .sim-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);height:18px;width:98px;background:#222e3e;border-radius:0 0 15px 15px;z-index:4}
+        .sim-phone-screen{height:100%;overflow-y:auto;scrollbar-width:none;background:#fff8f8;color:#111827}.sim-phone-screen::-webkit-scrollbar{display:none}
 
-/* Nova tela de Login do Paciente */
-.sim-login{min-height:100%;background:var(--sim-accent);color:#111827;text-align:left;padding:30px 0 0;display:flex;flex-direction:column}
-.sim-login-top{padding:0 16px 18px}
-.sim-login .sim-pill{display:inline-flex;align-items:center;gap:4px;font-size:8px;letter-spacing:.06em;border:1px solid #00000033;background:#ffffff22;color:#ffffff;border-radius:40px;padding:5px 11px;font-weight:800;text-transform:uppercase;margin-bottom:18px}
-.sim-login-logo{width:46px;height:46px;background:#fff;border-radius:14px;display:grid;place-items:center;box-shadow:0 8px 18px #00000018;margin-bottom:10px}
-.sim-login h3{font-family:'Dancing Script',cursive;font-size:31px;font-weight:700;color:#fff;margin:0;line-height:1.05;text-shadow:0 1px 2px #00000018}
-.sim-login-sub{font-size:10px;color:#ffffffdc;font-weight:600;margin-top:3px;display:block}
-.sim-login-panel{margin-top:auto;width:100%;padding:22px 16px 18px;background:#fff;border-radius:26px 26px 0 0;box-shadow:0 -10px 26px #00000012;text-align:left}
-.sim-login-panel h4{font-size:14px;font-weight:800;color:#111827;margin-bottom:10px}
-.sim-login-label{font-size:9px;font-weight:700;color:#374151;display:block;margin-bottom:5px}
-.sim-login-input-wrap{position:relative;margin-bottom:12px}
-.sim-login-input-wrap span{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:#6b7280;font-size:12px;font-weight:700}
-.sim-login-panel input{width:100%;background:#fff;color:#111827;border:1px solid #d1d5db;padding:10px 10px 10px 28px;border-radius:12px;font-size:10px;outline:none;margin:0}
-.sim-login-panel input::placeholder{color:#9ca3af}
-.sim-login-panel button{background:var(--sim-accent);color:#fff;border-radius:12px;font-size:11px;font-weight:800;width:100%;padding:11px;box-shadow:0 6px 14px var(--sim-soft);transition:opacity .2s}
-.sim-login-panel button:hover{opacity:.92}
-.sim-login-signature{margin-top:18px;text-align:center;font-family:'Dancing Script',cursive;font-size:19px;color:#9ca3af}
+        /* Nova tela de Login do Paciente */
+        .sim-login{min-height:100%;background:var(--sim-accent);color:#111827;text-align:left;padding:30px 0 0;display:flex;flex-direction:column}
+        .sim-login-top{padding:0 16px 18px}
+        .sim-login .sim-pill{display:inline-flex;align-items:center;gap:4px;font-size:8px;letter-spacing:.06em;border:1px solid #00000033;background:#ffffff22;color:#ffffff;border-radius:40px;padding:5px 11px;font-weight:800;text-transform:uppercase;margin-bottom:18px}
+        .sim-login-logo{width:46px;height:46px;background:#fff;border-radius:14px;display:grid;place-items:center;box-shadow:0 8px 18px #00000018;margin-bottom:10px}
+        .sim-login h3{font-family:'Dancing Script',cursive;font-size:31px;font-weight:700;color:#fff;margin:0;line-height:1.05;text-shadow:0 1px 2px #00000018}
+        .sim-login-sub{font-size:10px;color:#ffffffdc;font-weight:600;margin-top:3px;display:block}
+        .sim-login-panel{margin-top:auto;width:100%;padding:22px 16px 18px;background:#fff;border-radius:26px 26px 0 0;box-shadow:0 -10px 26px #00000012;text-align:left}
+        .sim-login-panel h4{font-size:14px;font-weight:800;color:#111827;margin-bottom:10px}
+        .sim-login-label{font-size:9px;font-weight:700;color:#374151;display:block;margin-bottom:5px}
+        .sim-login-input-wrap{position:relative;margin-bottom:12px}
+        .sim-login-input-wrap span{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:#6b7280;font-size:12px;font-weight:700}
+        .sim-login-panel input{width:100%;background:#fff;color:#111827;border:1px solid #d1d5db;padding:10px 10px 10px 28px;border-radius:12px;font-size:10px;outline:none;margin:0}
+        .sim-login-panel input::placeholder{color:#9ca3af}
+        .sim-login-panel button{background:var(--sim-accent);color:#fff;border-radius:12px;font-size:11px;font-weight:800;width:100%;padding:11px;box-shadow:0 6px 14px var(--sim-soft);transition:opacity .2s}
+        .sim-login-panel button:hover{opacity:.92}
+        .sim-login-signature{margin-top:18px;text-align:center;font-family:'Dancing Script',cursive;font-size:19px;color:#9ca3af}
 
-/* Nova área interna do paciente (Home) */
-.sim-patient-page{padding:26px 11px 62px;min-height:100%;background:#fafaf8}
-.sim-p-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
-.sim-p-user{display:flex;align-items:center;gap:9px;min-width:0}
-.sim-avatar{width:40px;height:40px;flex:none;background:#f3f0e6;color:#1f2937;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;position:relative}
-.sim-avatar-cam{position:absolute;right:-2px;bottom:-2px;width:16px;height:16px;border-radius:50%;background:var(--sim-accent);color:#fff;font-size:8px;display:grid;place-items:center;border:2px solid #fafaf8}
-.sim-p-user h3{font-weight:800;font-size:14px;color:#111827;line-height:1.15}
-.sim-p-user span{display:block;font-size:8.5px;color:#6b7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:140px}
-.sim-p-menu{width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid #e5e7eb;display:grid;place-items:center;font-size:12px;color:#374151}
-.sim-msg-day{background:#f3f0e6;border-radius:12px;padding:8px 10px;font-size:9px;color:#374151;margin-bottom:10px}
-.sim-p-top-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}
-.sim-p-dark-card{background:#2d2a1b;color:#fff;border-radius:16px;padding:12px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;min-height:112px}
-.sim-p-dark-card .sim-card-ico{font-size:15px}
-.sim-p-dark-card strong{font-size:11px;font-weight:800;display:block;margin-top:8px;line-height:1.15}
-.sim-p-dark-card small{font-size:8px;color:#d1d5db;display:block;margin-top:6px;border-top:1px solid #ffffff22;padding-top:5px}
-.sim-p-light-card{background:#f5f2e8;border-radius:16px;padding:12px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;min-height:112px}
-.sim-p-light-card strong{font-size:11px;font-weight:800;color:#111827;line-height:1.15}
-.sim-p-light-btn{background:var(--sim-accent);color:#fff;border-radius:10px;padding:6px 4px;font-size:8.5px;font-weight:800;text-align:center;width:100%;margin-top:8px}
-.sim-help-bar{width:100%;background:#fff;border:1.5px solid var(--sim-accent);border-radius:14px;padding:8px 10px;display:flex;align-items:center;gap:8px;text-align:left;margin-bottom:10px}
-.sim-help-sos{background:var(--sim-accent);color:#fff;font-size:8px;font-weight:900;padding:6px 7px;border-radius:8px;letter-spacing:.03em;flex:none}
-.sim-help-bar strong{font-size:10px;color:#111827;display:block;line-height:1.15}
-.sim-help-bar small{font-size:8px;color:#6b7280;display:block}
-.sim-shortcuts-wrap{background:#fff;border:1px solid #efede6;border-radius:18px;padding:10px 6px}
-.sim-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 3px}
-.sim-shortcut{background:transparent;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:3px 1px;color:#1f2937;font-size:7.5px;font-weight:700;line-height:1.12;text-align:center;transition:transform .2s}
-.sim-shortcut:hover{transform:translateY(-2px)}
-.sim-shortcut .sim-glyph{background:#f3f0e6;border-radius:10px;width:30px;height:30px;display:grid;place-items:center;color:var(--sim-dark);font-size:13px}
-.sim-phonebar{position:absolute;bottom:9px;left:16px;right:16px;border-top:1px solid #e2e8f0;background:#fffc;padding:8px;display:flex;justify-content:space-around;gap:5px;border-radius:11px;backdrop-filter:blur(10px)}
-.sim-phonebar button{font-size:10px;font-weight:700;color:#667085}.sim-phonebar button.active{color:var(--sim-dark)}
-.sim-back{color:var(--sim-dark);font-size:10px;font-weight:800;padding:5px 0 15px}.sim-detail{background:white;border-radius:15px;padding:14px;box-shadow:0 2px 12px #00000008;font-size:11px}
-.sim-detail h3{font-size:16px;font-weight:800;margin-bottom:9px}.sim-detail p{color:#475569;line-height:1.65}.sim-detail-list{margin-top:12px;display:grid;gap:9px}.sim-detail-row{background:#f8fafc;border:1px solid #e2e8f0;padding:10px;border-radius:9px}
-.sim-caption{font-size:10px;color:#64748b;text-align:center;margin-top:13px;max-width:340px;line-height:1.5; margin-left:auto; margin-right:auto;}
+        /* Nova área interna do paciente (Home) */
+        .sim-patient-page{padding:26px 11px 62px;min-height:100%;background:#fafaf8}
+        .sim-p-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
+        .sim-p-user{display:flex;align-items:center;gap:9px;min-width:0}
+        .sim-avatar{width:40px;height:40px;flex:none;background:#f3f0e6;color:#1f2937;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;position:relative}
+        .sim-avatar-cam{position:absolute;right:-2px;bottom:-2px;width:16px;height:16px;border-radius:50%;background:var(--sim-accent);color:#fff;font-size:8px;display:grid;place-items:center;border:2px solid #fafaf8}
+        .sim-p-user h3{font-weight:800;font-size:14px;color:#111827;line-height:1.15}
+        .sim-p-user span{display:block;font-size:8.5px;color:#6b7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:140px}
+        .sim-p-menu{width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid #e5e7eb;display:grid;place-items:center;font-size:12px;color:#374151}
+        .sim-msg-day{background:#f3f0e6;border-radius:12px;padding:8px 10px;font-size:9px;color:#374151;margin-bottom:10px}
+        .sim-p-top-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}
+        .sim-p-dark-card{background:#2d2a1b;color:#fff;border-radius:16px;padding:12px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;min-height:112px}
+        .sim-p-dark-card .sim-card-ico{font-size:15px}
+        .sim-p-dark-card strong{font-size:11px;font-weight:800;display:block;margin-top:8px;line-height:1.15}
+        .sim-p-dark-card small{font-size:8px;color:#d1d5db;display:block;margin-top:6px;border-top:1px solid #ffffff22;padding-top:5px}
+        .sim-p-light-card{background:#f5f2e8;border-radius:16px;padding:12px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;min-height:112px}
+        .sim-p-light-card strong{font-size:11px;font-weight:800;color:#111827;line-height:1.15}
+        .sim-p-light-btn{background:var(--sim-accent);color:#fff;border-radius:10px;padding:6px 4px;font-size:8.5px;font-weight:800;text-align:center;width:100%;margin-top:8px}
+        .sim-help-bar{width:100%;background:#fff;border:1.5px solid var(--sim-accent);border-radius:14px;padding:8px 10px;display:flex;align-items:center;gap:8px;text-align:left;margin-bottom:10px}
+        .sim-help-sos{background:var(--sim-accent);color:#fff;font-size:8px;font-weight:900;padding:6px 7px;border-radius:8px;letter-spacing:.03em;flex:none}
+        .sim-help-bar strong{font-size:10px;color:#111827;display:block;line-height:1.15}
+        .sim-help-bar small{font-size:8px;color:#6b7280;display:block}
+        .sim-shortcuts-wrap{background:#fff;border:1px solid #efede6;border-radius:18px;padding:10px 6px}
+        .sim-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 3px}
+        .sim-shortcut{background:transparent;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;padding:3px 1px;color:#1f2937;font-size:7.5px;font-weight:700;line-height:1.12;text-align:center;transition:transform .2s}
+        .sim-shortcut:hover{transform:translateY(-2px)}
+        .sim-shortcut .sim-glyph{background:#f3f0e6;border-radius:10px;width:30px;height:30px;display:grid;place-items:center;color:var(--sim-dark);font-size:13px}
+        .sim-phonebar{position:absolute;bottom:9px;left:16px;right:16px;border-top:1px solid #e2e8f0;background:#fffc;padding:8px;display:flex;justify-content:space-around;gap:5px;border-radius:11px;backdrop-filter:blur(10px)}
+        .sim-phonebar button{font-size:10px;font-weight:700;color:#667085}.sim-phonebar button.active{color:var(--sim-dark)}
+        .sim-back{color:var(--sim-dark);font-size:10px;font-weight:800;padding:5px 0 15px}.sim-detail{background:white;border-radius:15px;padding:14px;box-shadow:0 2px 12px #00000008;font-size:11px}
+        .sim-detail h3{font-size:16px;font-weight:800;margin-bottom:9px}.sim-detail p{color:#475569;line-height:1.65}.sim-detail-list{margin-top:12px;display:grid;gap:9px}.sim-detail-row{background:#f8fafc;border:1px solid #e2e8f0;padding:10px;border-radius:9px}
+        .sim-caption{font-size:10px;color:#64748b;text-align:center;margin-top:13px;max-width:340px;line-height:1.5; margin-left:auto; margin-right:auto;}
 
-/* Novo Painel do Nutricionista (Admin) */
-.sim-desktop{width:100%;max-width:620px;height:525px;background:#f5f3fa;border-radius:17px;box-shadow:0 25px 55px #0f172a22;overflow:hidden;border:1px solid #e2ddf0;text-align:left;font-family:'Plus Jakarta Sans',Arial,sans-serif}
-.sim-desktop-top{height:40px;background:#fff;border-bottom:1px solid #ece8f3;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:9px;color:#475569}
-.sim-desktop-select-btn{background:var(--sim-accent);color:#fff;font-size:8.5px;font-weight:800;padding:5px 10px;border-radius:999px}
-.sim-desktop-body{height:calc(100% - 40px);display:grid;grid-template-columns:152px minmax(0,1fr)}
-.sim-sidebar{background:#1f0a34;color:#e9d5ff;padding:10px 7px;overflow-y:auto;scrollbar-width:thin}
-.sim-sidebar h3{font-size:11px;font-weight:800;line-height:1.25;margin:0 4px 10px;color:#fff}.sim-nav-title{font-size:7.5px;text-transform:uppercase;color:#a78bfa;font-weight:800;letter-spacing:.04em;margin:11px 4px 5px}
-.sim-nav-item{display:block;width:100%;text-align:left;padding:6px 6px;border-radius:8px;font-size:8.5px;font-weight:700;line-height:1.25;color:#ede9fe}
-.sim-nav-item:hover{background:#ffffff14}.sim-nav-item.active{background:var(--sim-accent);color:white}
-.sim-workspace{padding:12px;overflow-y:auto;min-width:0;background:radial-gradient(circle at top right,#ede9fe 0%,#f5f3fa 55%)}
-.sim-workspace h3{font-size:17px;font-weight:800;margin-bottom:10px;color:#152633}.sim-workspace h4{font-size:11px;font-weight:800}
-.sim-admin-banner{background:linear-gradient(120deg,var(--sim-accent),var(--sim-dark));color:#fff;border-radius:16px;padding:13px 14px;margin-bottom:11px;box-shadow:0 8px 20px var(--sim-soft)}
-.sim-admin-banner small{display:inline-block;font-size:7.5px;background:#ffffff22;padding:3px 8px;border-radius:999px;font-weight:700;margin-bottom:6px}
-.sim-admin-banner h3{font-size:18px;font-weight:900;color:#fff;margin:0 0 2px}
-.sim-admin-banner p{font-size:9px;color:#ffffffdc;margin-bottom:9px}
-.sim-admin-pills{display:flex;flex-wrap:wrap;gap:4px}
-.sim-admin-pill{background:#ffffff1f;border:1px solid #ffffff26;color:#fff;border-radius:999px;padding:3px 7px;font-size:7.5px;font-weight:700}
-.sim-admin-grid{display:grid;grid-template-columns:1.2fr .95fr;gap:8px}
-.sim-admin-card{background:#fff;border:1px solid #ebe6f4;border-radius:14px;padding:10px}
-.sim-admin-mini-row{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:7px 0}
-.sim-admin-mini{border-radius:9px;padding:6px;text-align:center;font-size:7.5px;font-weight:700}
-.sim-admin-mini b{display:block;font-size:12px;color:#111827}
-.sim-attn-item{background:#f8f7fc;border:1px solid #ebe7f5;border-radius:10px;padding:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:6px;font-size:8.5px}
-.sim-attn-item strong{display:block;color:#111827;font-size:9px}
-.sim-attn-item small{color:#64748b;font-size:7.5px}
-@media(max-width:640px){.sim-desktop-body{grid-template-columns:122px minmax(0,1fr)}.sim-desktop{height:500px}.sim-sidebar{padding:8px 5px}.sim-workspace{padding:10px 8px}.sim-admin-grid{grid-template-columns:1fr}}
+        /* Novo Painel do Nutricionista (Admin) */
+        .sim-desktop{width:100%;max-width:620px;height:525px;background:#f5f3fa;border-radius:17px;box-shadow:0 25px 55px #0f172a22;overflow:hidden;border:1px solid #e2ddf0;text-align:left;font-family:'Plus Jakarta Sans',Arial,sans-serif}
+        .sim-desktop-top{height:40px;background:#fff;border-bottom:1px solid #ece8f3;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:9px;color:#475569}
+        .sim-desktop-select-btn{background:var(--sim-accent);color:#fff;font-size:8.5px;font-weight:800;padding:5px 10px;border-radius:999px}
+        .sim-desktop-body{height:calc(100% - 40px);display:grid;grid-template-columns:152px minmax(0,1fr)}
+        .sim-sidebar{background:#1f0a34;color:#e9d5ff;padding:10px 7px;overflow-y:auto;scrollbar-width:thin}
+        .sim-sidebar h3{font-size:11px;font-weight:800;line-height:1.25;margin:0 4px 10px;color:#fff}.sim-nav-title{font-size:7.5px;text-transform:uppercase;color:#a78bfa;font-weight:800;letter-spacing:.04em;margin:11px 4px 5px}
+        .sim-nav-item{display:block;width:100%;text-align:left;padding:6px 6px;border-radius:8px;font-size:8.5px;font-weight:700;line-height:1.25;color:#ede9fe}
+        .sim-nav-item:hover{background:#ffffff14}.sim-nav-item.active{background:var(--sim-accent);color:white}
+        .sim-workspace{padding:12px;overflow-y:auto;min-width:0;background:radial-gradient(circle at top right,#ede9fe 0%,#f5f3fa 55%)}
+        .sim-workspace h3{font-size:17px;font-weight:800;margin-bottom:10px;color:#152633}.sim-workspace h4{font-size:11px;font-weight:800}
+        .sim-admin-banner{background:linear-gradient(120deg,var(--sim-accent),var(--sim-dark));color:#fff;border-radius:16px;padding:13px 14px;margin-bottom:11px;box-shadow:0 8px 20px var(--sim-soft)}
+        .sim-admin-banner small{display:inline-block;font-size:7.5px;background:#ffffff22;padding:3px 8px;border-radius:999px;font-weight:700;margin-bottom:6px}
+        .sim-admin-banner h3{font-size:18px;font-weight:900;color:#fff;margin:0 0 2px}
+        .sim-admin-banner p{font-size:9px;color:#ffffffdc;margin-bottom:9px}
+        .sim-admin-pills{display:flex;flex-wrap:wrap;gap:4px}
+        .sim-admin-pill{background:#ffffff1f;border:1px solid #ffffff26;color:#fff;border-radius:999px;padding:3px 7px;font-size:7.5px;font-weight:700}
+        .sim-admin-grid{display:grid;grid-template-columns:1.2fr .95fr;gap:8px}
+        .sim-admin-card{background:#fff;border:1px solid #ebe6f4;border-radius:14px;padding:10px}
+        .sim-admin-mini-row{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:7px 0}
+        .sim-admin-mini{border-radius:9px;padding:6px;text-align:center;font-size:7.5px;font-weight:700}
+        .sim-admin-mini b{display:block;font-size:12px;color:#111827}
+        .sim-attn-item{background:#f8f7fc;border:1px solid #ebe7f5;border-radius:10px;padding:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:6px;font-size:8.5px}
+        .sim-attn-item strong{display:block;color:#111827;font-size:9px}
+        .sim-attn-item small{color:#64748b;font-size:7.5px}
+        @media(max-width:640px){.sim-desktop-body{grid-template-columns:122px minmax(0,1fr)}.sim-desktop{height:500px}.sim-sidebar{padding:8px 5px}.sim-workspace{padding:10px 8px}.sim-admin-grid{grid-template-columns:1fr}}
 
-/* Detalhamento interativo das interfaces demonstrativas */
-.sim-detail{padding:12px}.sim-detail h3{margin-bottom:5px}.sim-kicker{font-size:9px;font-weight:800;color:var(--sim-dark);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px}
-.sim-muted{font-size:9px;color:#718096;line-height:1.5}.sim-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:10px 0}
-.sim-metric{background:var(--sim-soft);padding:8px 3px;border-radius:9px;text-align:center}.sim-metric b{display:block;color:var(--sim-dark);font-size:12px}.sim-metric small{font-size:8px;color:#64748b}
-.sim-panel-card{background:#fff;border:1px solid #e7ebf0;border-radius:12px;padding:10px;margin:8px 0;box-shadow:0 2px 9px #17223806}
-.sim-card-title{font-size:11px;font-weight:800;color:#18283a;margin-bottom:6px}.sim-detail-line{display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid #eef0f4;padding:6px 0;font-size:9px;color:#455468}
-.sim-detail-line:first-of-type{border-top:0}.sim-tag{border-radius:7px;padding:3px 5px;font-weight:800;background:var(--sim-soft);color:var(--sim-dark);font-size:8px;white-space:nowrap}
-.sim-action{display:inline-flex;align-items:center;justify-content:center;background:var(--sim-accent);color:white!important;padding:8px 10px;border-radius:8px;font-size:9px;font-weight:800;margin-top:7px;cursor:pointer}
-.sim-chip-bar{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0}.sim-chip{background:#edf1f5;border:1px solid #dde5ec;border-radius:8px;padding:5px 7px;font-size:9px;font-weight:700;color:#435166}.sim-chip.selected{background:var(--sim-soft);border-color:var(--sim-accent);color:var(--sim-dark)}
-.sim-progress-track{height:6px;background:#e8eef3;border-radius:8px;overflow:hidden;margin:7px 0}.sim-progress-track>span{display:block;height:100%;background:var(--sim-accent);border-radius:8px}
-.sim-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-top:8px}.sim-day{font-size:9px;text-align:center;padding:6px 1px;border-radius:6px;min-width:0}.sim-day.head{font-weight:800;color:#75859a}.sim-day.marked{background:var(--sim-soft);color:var(--sim-dark);font-weight:800}.sim-day.selected{background:var(--sim-accent);color:white}
-.sim-workspace .sim-panel-card{margin:7px 0}.sim-workspace .sim-detail-line{font-size:9px}.sim-workspace .sim-metric-grid{margin:8px 0}.sim-workspace .sim-metric b{font-size:12px}
-.sim-schedule{border-left:2px solid var(--sim-accent);padding:4px 0 4px 8px;margin:8px 0;font-size:9px}.sim-schedule strong{display:block;font-size:10px;color:#183044}.sim-schedule span{font-size:9px;color:#64748b}
-.sim-prof-input{width:100%;border:1px solid #d9e2eb;border-radius:7px;padding:7px 8px;background:white;font-size:10px;margin-top:5px}
-.sim-toast{margin-top:8px;background:var(--sim-soft);padding:8px;border-radius:9px;color:var(--sim-dark);font-size:9px;font-weight:700}
+        /* Detalhamento interativo das interfaces demonstrativas */
+        .sim-detail{padding:12px}.sim-detail h3{margin-bottom:5px}.sim-kicker{font-size:9px;font-weight:800;color:var(--sim-dark);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px}
+        .sim-muted{font-size:9px;color:#718096;line-height:1.5}.sim-metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:10px 0}
+        .sim-metric{background:var(--sim-soft);padding:8px 3px;border-radius:9px;text-align:center}.sim-metric b{display:block;color:var(--sim-dark);font-size:12px}.sim-metric small{font-size:8px;color:#64748b}
+        .sim-panel-card{background:#fff;border:1px solid #e7ebf0;border-radius:12px;padding:10px;margin:8px 0;box-shadow:0 2px 9px #17223806}
+        .sim-card-title{font-size:11px;font-weight:800;color:#18283a;margin-bottom:6px}.sim-detail-line{display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid #eef0f4;padding:6px 0;font-size:9px;color:#455468}
+        .sim-detail-line:first-of-type{border-top:0}.sim-tag{border-radius:7px;padding:3px 5px;font-weight:800;background:var(--sim-soft);color:var(--sim-dark);font-size:8px;white-space:nowrap}
+        .sim-action{display:inline-flex;align-items:center;justify-content:center;background:var(--sim-accent);color:white!important;padding:8px 10px;border-radius:8px;font-size:9px;font-weight:800;margin-top:7px;cursor:pointer}
+        .sim-chip-bar{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0}.sim-chip{background:#edf1f5;border:1px solid #dde5ec;border-radius:8px;padding:5px 7px;font-size:9px;font-weight:700;color:#435166}.sim-chip.selected{background:var(--sim-soft);border-color:var(--sim-accent);color:var(--sim-dark)}
+        .sim-progress-track{height:6px;background:#e8eef3;border-radius:8px;overflow:hidden;margin:7px 0}.sim-progress-track>span{display:block;height:100%;background:var(--sim-accent);border-radius:8px}
+        .sim-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-top:8px}.sim-day{font-size:9px;text-align:center;padding:6px 1px;border-radius:6px;min-width:0}.sim-day.head{font-weight:800;color:#75859a}.sim-day.marked{background:var(--sim-soft);color:var(--sim-dark);font-weight:800}.sim-day.selected{background:var(--sim-accent);color:white}
+        .sim-workspace .sim-panel-card{margin:7px 0}.sim-workspace .sim-detail-line{font-size:9px}.sim-workspace .sim-metric-grid{margin:8px 0}.sim-workspace .sim-metric b{font-size:12px}
+        .sim-schedule{border-left:2px solid var(--sim-accent);padding:4px 0 4px 8px;margin:8px 0;font-size:9px}.sim-schedule strong{display:block;font-size:10px;color:#183044}.sim-schedule span{font-size:9px;color:#64748b}
+        .sim-prof-input{width:100%;border:1px solid #d9e2eb;border-radius:7px;padding:7px 8px;background:white;font-size:10px;margin-top:5px}
+        .sim-toast{margin-top:8px;background:var(--sim-soft);padding:8px;border-radius:9px;color:var(--sim-dark);font-size:9px;font-weight:700}
 
-/* PWA Animation classes */
-@keyframes pwaBounce {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-5px); }
-}
-.pwa-pulse { animation: pwaBounce 2s infinite; }
+        @keyframes pwaBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        .pwa-pulse { animation: pwaBounce 2s infinite; }
     </style>
 </head>
 <body class="antialiased selection:bg-brand-500 selection:text-white">
@@ -252,66 +248,51 @@
         </div>
     </header>
 
-    <!-- SECTION 1: HERO -->
-    <section class="relative pt-12 pb-20 md:py-24 overflow-hidden border-b border-gray-200">
+    <!-- SECTION 1: HERO (OBJETIVO E SEM POLUIÇÃO VISUAL) -->
+    <section class="relative pt-10 pb-16 md:py-20 overflow-hidden border-b border-gray-200">
         <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brand-500/10 via-transparent to-transparent pointer-events-none"></div>
         
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
                 
-                <!-- Hero Left Copywriting -->
+                <!-- Hero Left Copywriting (Resumido e Direto ao Ponto) -->
                 <div class="lg:col-span-6 text-left">
-                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-50 border border-brand-200 text-brand-600 font-semibold text-xs mb-5 uppercase tracking-wider">
-                        Pagamento único • Sem mensalidade • Vitalício
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-200 text-brand-600 font-semibold text-xs mb-4 uppercase tracking-wider">
+                        Vitalício • Sem mensalidade
                     </div>
                     
-                    <h1 class="text-[2rem] sm:text-5xl lg:text-6xl font-black text-gray-900 leading-[1.15] mb-6 tracking-tight">
-                        O <span class="bg-gradient-to-r from-brand-600 to-emerald-500 bg-clip-text text-transparent">Software</span> que leva
-                        <span class="relative inline-block pb-1 mt-1">
-                            <span class="relative z-10 text-gray-900">o seu nome, sua marca <span class="whitespace-nowrap">e sua identidade.</span></span>
-                            <span class="absolute left-0 bottom-0 w-full h-1.5 bg-gradient-to-r from-brand-500 to-emerald-400 rounded-full"></span>
+                    <h1 class="text-3xl sm:text-5xl font-black text-gray-900 leading-[1.15] mb-4 tracking-tight">
+                        O <span class="bg-gradient-to-r from-brand-600 to-emerald-500 bg-clip-text text-transparent">Software</span> que leva o seu nome, sua marca e
+                        <span class="relative inline-block whitespace-nowrap">
+                            <span class="relative z-10 text-gray-900">sua identidade.</span>
+                            <span aria-hidden="true" class="absolute inset-x-0 bottom-1 h-2.5 sm:h-3 bg-gradient-to-r from-brand-400/35 to-emerald-300/35 rounded-md -z-0"></span>
                         </span>
                     </h1>
                     
-                    <p class="text-lg sm:text-xl text-gray-600 mb-6 font-light leading-relaxed">
-                        Desenvolvido por nutricionista, pensado exclusivamente para nutricionistas. Tenha um <strong class="font-semibold text-gray-900">software personalizado</strong> totalmente adaptado ao seu nome e suas cores, sem nenhuma mensalidade ou anuidade.
+                    <p class="text-base sm:text-lg text-gray-600 mb-6 leading-relaxed max-w-xl">
+                        Feito para nutricionistas e totalmente personalizado com suas cores e sua marca — sem mensalidades ou anuidades.
                     </p>
 
-                    <!-- Destaque de Preço, CTA e Resumo da Economia no Topo -->
-                    <div class="mb-8">
-                        <p class="text-lg sm:text-xl font-extrabold text-brand-700 mb-4">
-                            Por apenas R$ 97,90 — pagamento único, sem mensalidade
+                    <!-- Bloco Único e Objetivo de Preço + Ação -->
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm max-w-md">
+                        <div class="flex items-baseline gap-2 mb-1">
+                            <span class="text-2xl sm:text-3xl font-black text-brand-700">R$ 97,90</span>
+                            <span class="text-xs sm:text-sm font-bold text-gray-600 uppercase tracking-wide">pagamento único</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mb-4">
+                            Economize frente aos ~R$ 948/ano cobrados pelos sistemas comuns.
                         </p>
-                        <a href="#oferta" onclick="trackInitiateCheckout()" class="inline-flex items-center justify-center bg-brand-500 hover:bg-brand-600 text-white font-black text-lg sm:text-xl py-4 px-8 rounded-2xl shadow-lg shadow-brand-500/25 hover:-translate-y-0.5 transition-all w-full sm:w-auto">
+                        <a href="#oferta" onclick="trackInitiateCheckout()" class="inline-flex items-center justify-center bg-brand-500 hover:bg-brand-600 text-white font-black text-base sm:text-lg py-3.5 px-7 rounded-xl shadow-md shadow-brand-500/20 hover:-translate-y-0.5 transition-all w-full">
                             Quero meu software
                         </a>
-                        <p class="text-xs sm:text-sm text-gray-600 mt-3 font-medium">
-                            Softwares do mercado: ~R$ 948/ano em mensalidades. Aqui: R$ 97,90 uma única vez.
-                        </p>
-                    </div>
-
-                    <!-- Benefícios Rápidos Hero -->
-                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8 text-sm">
-                        <div class="flex items-center gap-2 text-gray-700">
-                            <span class="w-2 h-2 rounded-full bg-brand-500 shadow-glow"></span>
-                            Ecossistema Vitalício
-                        </div>
-                        <div class="flex items-center gap-2 text-gray-700">
-                            <span class="w-2 h-2 rounded-full bg-brand-500 shadow-glow"></span>
-                            Sua Cor, Seu Nome
-                        </div>
-                        <div class="flex items-center gap-2 text-gray-700">
-                            <span class="w-2 h-2 rounded-full bg-brand-500 shadow-glow"></span>
-                            Pagamento Único
-                        </div>
                     </div>
                 </div>
 
                 <!-- Simulador de interfaces reais: paciente e nutricionista -->
                 <div class="lg:col-span-6 flex flex-col items-center w-full" id="simulador">
-                    <div class="text-center mb-4 w-full">
-                        <span class="text-xs text-gray-500 uppercase tracking-widest block mb-2">Simulador interativo</span>
-                        <p class="text-sm text-gray-600 mb-3">Veja como seu software fica com a sua identidade.</p>
+                    <div class="text-center mb-3 w-full">
+                        <span class="text-xs text-gray-500 uppercase tracking-widest block mb-1">Simulador interativo</span>
+                        <p class="text-sm text-gray-600 mb-3">Teste com a sua cor e o seu nome:</p>
                         <div class="sim-colors" role="group" aria-label="Escolha a cor da identidade visual">
                             <button type="button" class="sim-swatch" style="--swatch:#10b981" data-color="#10b981" aria-label="Verde" aria-pressed="false"></button>
                             <button type="button" class="sim-swatch" style="--swatch:#6366f1" data-color="#6366f1" aria-label="Roxo" aria-pressed="false"></button>
@@ -319,7 +300,6 @@
                             <button type="button" class="sim-swatch" style="--swatch:#c32124" data-color="#c32124" aria-label="Vermelho" aria-pressed="false"></button>
                             <button type="button" class="sim-swatch" style="--swatch:#475569" data-color="#475569" aria-label="Cinza azulado" aria-pressed="false"></button>
                         </div>
-                        <p class="text-[10px] text-gray-500 mt-2 font-medium">E muito mais! Você poderá configurar o software com <strong class="text-gray-700">qualquer cor</strong> da sua paleta oficial.</p>
                         
                         <div class="sim-switch" role="group" aria-label="Interface exibida">
                             <button type="button" data-mode="patient" class="active" aria-pressed="true">📱 Área do paciente</button>
@@ -379,302 +359,293 @@
         </div>
     </section>
 
-    <!-- NEW SECTION: PLANO ALIMENTAR INTUITIVO + FOLHA EM BRANCO COM @ (MINIMIZADO) -->
-    <section id="plano-alimentar" class="py-6 md:py-8 bg-white border-b border-gray-200 overflow-hidden relative">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
-                <button type="button" aria-expanded="false" aria-controls="feat-body-plano" onclick="toggleFeatureSection('plano', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-2xl bg-purple-50 border border-purple-200 flex items-center justify-center text-2xl shrink-0">
-                            🥗
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700 block mb-0.5">Prescrição Ágil e Visual</span>
-                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
-                                Plano alimentar <span class="text-purple-700">100% intuitivo</span> — até em folha em branco
-                            </h2>
-                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver como funciona o texto livre com atalho @ e cálculos automáticos</p>
-                        </div>
-                    </div>
-                    <span id="feat-icon-plano" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
-                </button>
-
-                <div id="feat-body-plano" class="hidden px-6 pb-8 pt-4 sm:px-8 sm:pb-10 border-t border-gray-100 bg-gray-50/40">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                        <!-- Coluna Esquerda: Texto Objetivo -->
-                        <div class="lg:col-span-6 text-left">
-                            <p class="text-sm sm:text-base text-gray-600 mb-5 leading-relaxed">
-                                Monte dietas completas em minutos, sem telas complicadas, com tudo o que você precisa em um só lugar.
-                            </p>
-
-                            <div class="space-y-3">
-                                <div class="flex items-start gap-3 bg-purple-50/70 p-3.5 rounded-xl border border-purple-100">
-                                    <span class="text-purple-700 text-lg mt-0.5">⚡</span>
-                                    <div>
-                                        <h3 class="text-sm font-bold text-gray-900">Folha em branco com atalho <span class="text-purple-700">@</span></h3>
-                                        <p class="text-xs text-gray-600">Digite a dieta como em um bloco de notas: ao escrever <strong>@arroz</strong>, os alimentos do banco já aparecem e são calculados na hora.</p>
-                                    </div>
-                                </div>
-                                <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-gray-200">
-                                    <span class="text-brand-600 text-lg mt-0.5">📊</span>
-                                    <div>
-                                        <h3 class="text-sm font-bold text-gray-900">Cálculos e gráficos automáticos</h3>
-                                        <p class="text-xs text-gray-600">Círculos por refeição e gráfico da dieta com divisão exata de proteínas, carboidratos, gorduras e calorias.</p>
-                                    </div>
-                                </div>
-                                <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-gray-200">
-                                    <span class="text-brand-600 text-lg mt-0.5">📄</span>
-                                    <div>
-                                        <h3 class="text-sm font-bold text-gray-900">Opções de substituição e PDF pronto</h3>
-                                        <p class="text-xs text-gray-600">Adicione <em>Opção 1, Opção 2</em>, reutilize receitas salvas e gere um PDF profissional com um clique.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Coluna Direita: Mockup Visual -->
-                        <div class="lg:col-span-6 space-y-4">
-                            <div class="bg-gradient-to-br from-purple-50 to-white border border-purple-200 rounded-3xl p-5 shadow-md">
-                                <div class="flex items-center justify-between mb-3">
-                                    <span class="text-xs font-extrabold text-purple-900">📝 Modo folha em branco</span>
-                                    <span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full">Cálculo automático</span>
-                                </div>
-                                <div class="bg-white border border-gray-200 rounded-xl p-3.5 text-xs text-gray-700 font-medium shadow-inner">
-                                    <span class="text-gray-400">Almoço: </span>
-                                    <span class="bg-purple-100 text-purple-800 px-1.5 py-0.5 rounded font-bold">@arroz</span>
-                                    <span class="animate-pulse text-purple-600 font-bold">|</span>
-                                    <div class="mt-2.5 pt-2 border-t border-gray-100 space-y-1.5 text-[11px]">
-                                        <div class="flex justify-between items-center bg-purple-50/70 px-2.5 py-1.5 rounded-lg">
-                                            <span class="font-bold text-gray-900">Arroz integral cozido · 100g</span>
-                                            <span class="text-purple-700 font-bold">124 kcal</span>
-                                        </div>
-                                        <div class="flex justify-between items-center px-2.5 py-1 text-gray-600">
-                                            <span>Arroz branco cozido · 100g</span>
-                                            <span>128 kcal</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- NEW SECTION: AGENDA ONLINE (MINIMIZADO) -->
-    <section id="agenda-online" class="py-6 md:py-8 bg-[#f8f9fa] border-b border-gray-200 overflow-hidden relative">
+    <!-- SECTION 2: CARDS COMPACTOS LADO A LADO (ABREM SOMENTE AO CLICAR) -->
+    <section id="recursos" class="py-14 md:py-20 bg-white border-b border-gray-200 relative">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
-                <button type="button" aria-expanded="false" aria-controls="feat-body-agenda" onclick="toggleFeatureSection('agenda', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-2xl bg-brand-50 border border-brand-200 flex items-center justify-center text-2xl shrink-0">
-                            📅
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600 block mb-0.5">Agenda Online</span>
-                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
-                                Link público para o próprio paciente <span class="text-brand-600">agendar sozinho</span>
-                            </h2>
-                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver como funciona o agendamento automático pelo WhatsApp ou Bio</p>
-                        </div>
-                    </div>
-                    <span id="feat-icon-agenda" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
-                </button>
+            <div class="text-center mb-8">
+                <span class="text-xs text-brand-600 font-semibold tracking-widest uppercase block mb-2">Recursos do Sistema</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight">
+                    Funcionalidades principais
+                </h2>
+                <p class="text-xs sm:text-sm text-gray-500 mt-1">
+                    Clique em cada card abaixo para expandir e conhecer os detalhes
+                </p>
+            </div>
 
-                <div id="feat-body-agenda" class="hidden px-6 pb-8 pt-4 sm:px-8 sm:pb-10 border-t border-gray-100 bg-gray-50/40">
-                    <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-                        <div class="text-left flex-1">
-                            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                                Compartilhe seu link no WhatsApp ou na Bio do Instagram. Você define seus horários disponíveis e o paciente escolhe a consulta sozinho — sem troca de mensagens.
-                            </p>
-                        </div>
+            <!-- Grade 2x2: Dois cards lado a lado, compactos e fechados até o clique -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
 
-                        <div class="w-full md:w-auto shrink-0 bg-white border border-gray-200 rounded-2xl p-4 flex flex-col gap-3 min-w-[260px] shadow-sm">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="text-[10px] uppercase tracking-wider font-bold text-gray-500">Seu link público</span>
-                                <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-bold">Ativo</span>
+                <!-- CARD 1: PRESCRIÇÃO ÁGIL / PLANO ALIMENTAR -->
+                <div id="plano-alimentar" data-card="plano" class="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden transition-all">
+                    <button type="button" aria-expanded="false" aria-controls="feat-body-plano" onclick="toggleFeatureSection('plano', this)" class="w-full p-4 sm:p-5 flex items-center justify-between gap-3 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div class="w-10 h-10 rounded-xl bg-purple-50 border border-purple-200 flex items-center justify-center text-xl shrink-0">
+                                🥗
                             </div>
-                            <span class="text-xs font-bold text-brand-600 break-all">https://seunome.web.app/agendar/</span>
-                            <button type="button" onclick="copyBookingLink(this)" class="w-full px-4 py-2 rounded-xl bg-gray-50 hover:bg-gray-100 border border-gray-300 text-xs font-bold text-gray-800 shadow-sm transition-all">
-                                📋 Copiar link de exemplo
-                            </button>
+                            <div class="min-w-0">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-purple-700 block">Prescrição Ágil</span>
+                                <h3 class="text-sm sm:text-base font-black text-gray-900 leading-snug">
+                                    Plano alimentar 100% intuitivo
+                                </h3>
+                                <p class="text-xs text-gray-500 truncate">Folha em branco com @ e cálculos na hora</p>
+                            </div>
+                        </div>
+                        <span id="feat-icon-plano" class="w-8 h-8 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-lg shrink-0 transition-colors">+</span>
+                    </button>
+
+                    <div id="feat-body-plano" class="hidden px-5 pb-6 pt-4 sm:px-6 sm:pb-7 border-t border-gray-100 bg-gray-50/40">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                            <div class="lg:col-span-6 text-left">
+                                <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+                                    Monte dietas completas em minutos, sem telas complicadas, com tudo o que você precisa em um só lugar.
+                                </p>
+                                <div class="space-y-2.5">
+                                    <div class="flex items-start gap-2.5 bg-purple-50/70 p-3 rounded-xl border border-purple-100">
+                                        <span class="text-purple-700 text-base mt-0.5">⚡</span>
+                                        <div>
+                                            <h4 class="text-xs sm:text-sm font-bold text-gray-900">Folha em branco com atalho <span class="text-purple-700">@</span></h4>
+                                            <p class="text-xs text-gray-600">Digite como em um bloco de notas: ao escrever <strong>@arroz</strong>, os alimentos aparecem e são calculados na hora.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-gray-200">
+                                        <span class="text-brand-600 text-base mt-0.5">📊</span>
+                                        <div>
+                                            <h4 class="text-xs sm:text-sm font-bold text-gray-900">Cálculos e gráficos automáticos</h4>
+                                            <p class="text-xs text-gray-600">Divisão exata de proteínas, carboidratos, gorduras e calorias por refeição.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-gray-200">
+                                        <span class="text-brand-600 text-base mt-0.5">📄</span>
+                                        <div>
+                                            <h4 class="text-xs sm:text-sm font-bold text-gray-900">Substituições e PDF pronto</h4>
+                                            <p class="text-xs text-gray-600">Adicione opções de troca, receitas salvas e gere um PDF profissional em 1 clique.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="lg:col-span-6">
+                                <div class="bg-gradient-to-br from-purple-50 to-white border border-purple-200 rounded-2xl p-4 shadow-sm">
+                                    <div class="flex items-center justify-between mb-2.5">
+                                        <span class="text-xs font-extrabold text-purple-900">📝 Modo folha em branco</span>
+                                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full">Cálculo automático</span>
+                                    </div>
+                                    <div class="bg-white border border-gray-200 rounded-xl p-3 text-xs text-gray-700 font-medium shadow-inner">
+                                        <span class="text-gray-400">Almoço: </span>
+                                        <span class="bg-purple-100 text-purple-800 px-1.5 py-0.5 rounded font-bold">@arroz</span>
+                                        <span class="animate-pulse text-purple-600 font-bold">|</span>
+                                        <div class="mt-2 pt-2 border-t border-gray-100 space-y-1.5 text-[11px]">
+                                            <div class="flex justify-between items-center bg-purple-50/70 px-2.5 py-1.5 rounded-lg">
+                                                <span class="font-bold text-gray-900">Arroz integral cozido · 100g</span>
+                                                <span class="text-purple-700 font-bold">124 kcal</span>
+                                            </div>
+                                            <div class="flex justify-between items-center px-2.5 py-1 text-gray-600">
+                                                <span>Arroz branco cozido · 100g</span>
+                                                <span>128 kcal</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- NEW SECTION: INSTALAÇÃO PWA (MINIMIZADO) -->
-    <section id="pwa" class="py-6 md:py-8 bg-white border-b border-gray-200 overflow-hidden relative">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
-                <button type="button" aria-expanded="false" aria-controls="feat-body-pwa" onclick="toggleFeatureSection('pwa', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl shrink-0">
-                            📱
+                <!-- CARD 2: AGENDA ONLINE -->
+                <div id="agenda-online" data-card="agenda" class="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden transition-all">
+                    <button type="button" aria-expanded="false" aria-controls="feat-body-agenda" onclick="toggleFeatureSection('agenda', this)" class="w-full p-4 sm:p-5 flex items-center justify-between gap-3 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 border border-brand-200 flex items-center justify-center text-xl shrink-0">
+                                📅
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block">Agenda Online</span>
+                                <h3 class="text-sm sm:text-base font-black text-gray-900 leading-snug">
+                                    Paciente agenda sozinho
+                                </h3>
+                                <p class="text-xs text-gray-500 truncate">Link público para WhatsApp ou Bio</p>
+                            </div>
                         </div>
-                        <div>
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600 block mb-0.5">Tecnologia PWA</span>
-                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
-                                O paciente instala o seu App Web com <span class="text-brand-600">apenas 1 clique</span>
-                            </h2>
-                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver como o ícone com a sua logo fica na tela inicial do celular do paciente</p>
+                        <span id="feat-icon-agenda" class="w-8 h-8 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-lg shrink-0 transition-colors">+</span>
+                    </button>
+
+                    <div id="feat-body-agenda" class="hidden px-5 pb-6 pt-4 sm:px-6 sm:pb-7 border-t border-gray-100 bg-gray-50/40">
+                        <div class="flex flex-col md:flex-row items-center justify-between gap-5">
+                            <div class="text-left flex-1">
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Compartilhe seu link no WhatsApp ou na Bio do Instagram. Você define seus horários disponíveis e o paciente escolhe a consulta sozinho — sem troca de mensagens.
+                                </p>
+                            </div>
+
+                            <div class="w-full md:w-auto shrink-0 bg-white border border-gray-200 rounded-xl p-4 flex flex-col gap-2.5 min-w-[250px] shadow-sm">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-[10px] uppercase tracking-wider font-bold text-gray-500">Seu link público</span>
+                                    <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-bold">Ativo</span>
+                                </div>
+                                <span class="text-xs font-bold text-brand-600 break-all">https://seunome.web.app/agendar/</span>
+                                <button type="button" onclick="copyBookingLink(this)" class="w-full px-3.5 py-2 rounded-lg bg-gray-50 hover:bg-gray-100 border border-gray-300 text-xs font-bold text-gray-800 shadow-sm transition-all">
+                                    📋 Copiar link de exemplo
+                                </button>
+                            </div>
                         </div>
                     </div>
-                    <span id="feat-icon-pwa" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
-                </button>
+                </div>
 
-                <div id="feat-body-pwa" class="hidden px-6 pb-8 pt-6 sm:px-8 sm:pb-10 border-t border-gray-100 bg-gray-50/40">
-                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                        <div class="text-left">
-                            <p class="text-base text-gray-600 mb-6 leading-relaxed">
-                                Esqueça a burocracia das lojas de aplicativos! Com a tecnologia PWA (Progressive Web App), você envia o link exclusivo do seu software diretamente no WhatsApp do paciente.
-                            </p>
-                            <ul class="space-y-4">
-                                <li class="flex items-start gap-3">
-                                    <span class="text-brand-500 text-xl">🔗</span>
-                                    <p class="text-sm text-gray-700"><strong>Link Exclusivo:</strong> O paciente clica no link enviado por você.</p>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="text-brand-500 text-xl">📥</span>
-                                    <p class="text-sm text-gray-700"><strong>Aviso Inteligente:</strong> Um botão de "Adicionar à Tela de Início" aparece na hora.</p>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="text-brand-500 text-xl">📱</span>
-                                    <p class="text-sm text-gray-700"><strong>Sua Logo no Celular:</strong> O aplicativo fica salvo na área de trabalho do paciente com a <strong>SUA LOGO</strong> e o seu nome!</p>
-                                </li>
-                            </ul>
+                <!-- CARD 3: TECNOLOGIA PWA -->
+                <div id="pwa" data-card="pwa" class="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden transition-all">
+                    <button type="button" aria-expanded="false" aria-controls="feat-body-pwa" onclick="toggleFeatureSection('pwa', this)" class="w-full p-4 sm:p-5 flex items-center justify-between gap-3 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-xl shrink-0">
+                                📱
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block">Tecnologia PWA</span>
+                                <h3 class="text-sm sm:text-base font-black text-gray-900 leading-snug">
+                                    App instalado com 1 clique
+                                </h3>
+                                <p class="text-xs text-gray-500 truncate">Sua logo na tela inicial do celular</p>
+                            </div>
                         </div>
-                        
-                        <div class="relative flex justify-center items-center">
-                            <div class="absolute w-72 h-72 bg-brand-100 rounded-full blur-3xl opacity-50 -z-10"></div>
+                        <span id="feat-icon-pwa" class="w-8 h-8 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-lg shrink-0 transition-colors">+</span>
+                    </button>
+
+                    <div id="feat-body-pwa" class="hidden px-5 pb-6 pt-5 sm:px-6 sm:pb-7 border-t border-gray-100 bg-gray-50/40">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                            <div class="text-left">
+                                <p class="text-sm text-gray-600 mb-5 leading-relaxed">
+                                    Esqueça a burocracia das lojas de aplicativos! Com a tecnologia PWA (Progressive Web App), você envia o link exclusivo do seu software diretamente no WhatsApp do paciente.
+                                </p>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start gap-2.5">
+                                        <span class="text-brand-500 text-lg">🔗</span>
+                                        <p class="text-xs sm:text-sm text-gray-700"><strong>Link Exclusivo:</strong> O paciente clica no link enviado por você.</p>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <span class="text-brand-500 text-lg">📥</span>
+                                        <p class="text-xs sm:text-sm text-gray-700"><strong>Aviso Inteligente:</strong> Um botão de "Adicionar à Tela de Início" aparece na hora.</p>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <span class="text-brand-500 text-lg">📱</span>
+                                        <p class="text-xs sm:text-sm text-gray-700"><strong>Sua Logo no Celular:</strong> O aplicativo fica salvo na tela inicial do paciente com a <strong>SUA LOGO</strong> e o seu nome!</p>
+                                    </li>
+                                </ul>
+                            </div>
                             
-                            <!-- Celular Visual -->
-                            <div class="w-64 h-[480px] bg-gray-900 rounded-[2.5rem] border-[10px] border-gray-900 relative shadow-2xl overflow-hidden flex flex-col">
-                                <div class="absolute top-0 inset-x-0 h-6 bg-gray-900 rounded-b-2xl z-20 w-32 mx-auto"></div>
-                                <div class="flex-1 bg-gray-50 w-full relative overflow-hidden">
-                                    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBvcGFjaXR5PSIwLjEiPjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNDAwIiBmaWxsPSIjY2JkNWUxIi8+PC9zdmc+')] bg-cover"></div>
-                                    
-                                    <!-- Apps ficticios -->
-                                    <div class="grid grid-cols-4 gap-4 p-6 pt-12 relative z-10">
-                                        <div class="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">💬</span></div>
-                                        <div class="w-10 h-10 bg-red-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">▶️</span></div>
-                                        <div class="w-10 h-10 bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">📷</span></div>
-                                        <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">🏦</span></div>
-                                        <div class="w-10 h-10 bg-blue-400 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">☀️</span></div>
-                                        <div class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-lg">✉️</span></div>
-                                    </div>
-                                    
-                                    <!-- O PWA App instalado animação -->
-                                    <div class="absolute bottom-36 inset-x-0 flex justify-center z-20 w-full px-4">
-                                        <div class="pwa-pulse flex flex-col items-center">
-                                            <div class="w-14 h-14 bg-brand-500 rounded-2xl shadow-lg flex items-center justify-center border-2 border-white mx-auto">
-                                                <span class="text-white font-black text-xl">N</span>
-                                            </div>
-                                            <span id="pwa-app-name" class="text-[10px] font-bold text-gray-800 mt-2 bg-white/70 px-2 py-0.5 rounded-full backdrop-blur-sm shadow-sm whitespace-nowrap overflow-hidden text-ellipsis max-w-full text-center">Nutri (Seu Nome)</span>
+                            <div class="relative flex justify-center items-center">
+                                <div class="w-60 h-[430px] bg-gray-900 rounded-[2.2rem] border-[8px] border-gray-900 relative shadow-xl overflow-hidden flex flex-col">
+                                    <div class="absolute top-0 inset-x-0 h-5 bg-gray-900 rounded-b-xl z-20 w-28 mx-auto"></div>
+                                    <div class="flex-1 bg-gray-50 w-full relative overflow-hidden">
+                                        <div class="grid grid-cols-4 gap-3 p-5 pt-10 relative z-10">
+                                            <div class="w-9 h-9 bg-green-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-base">💬</span></div>
+                                            <div class="w-9 h-9 bg-red-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-base">▶️</span></div>
+                                            <div class="w-9 h-9 bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-500 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-base">📷</span></div>
+                                            <div class="w-9 h-9 bg-blue-600 rounded-xl flex items-center justify-center shadow-sm"><span class="text-white text-base">🏦</span></div>
                                         </div>
-                                    </div>
-                                    
-                                    <!-- Botão Flutuante de Adicionar -->
-                                    <div class="absolute bottom-0 inset-x-0 bg-white p-4 rounded-t-3xl shadow-[0_-10px_20px_rgba(0,0,0,0.1)] z-30 transform transition-transform">
-                                        <div class="w-10 h-1 bg-gray-300 rounded-full mx-auto mb-3"></div>
-                                        <div class="flex items-center gap-3 mb-3">
-                                            <div class="w-10 h-10 bg-brand-500 rounded-xl flex items-center justify-center shrink-0">
-                                                <span class="text-white font-bold">N</span>
-                                            </div>
-                                            <div>
-                                                <h4 class="text-xs font-bold text-gray-900">Adicionar à tela de início</h4>
-                                                <p class="text-[9px] text-gray-500">Tenha acesso rápido ao seu plano.</p>
+                                        
+                                        <div class="absolute bottom-32 inset-x-0 flex justify-center z-20 w-full px-4">
+                                            <div class="pwa-pulse flex flex-col items-center">
+                                                <div class="w-12 h-12 bg-brand-500 rounded-2xl shadow-lg flex items-center justify-center border-2 border-white mx-auto">
+                                                    <span class="text-white font-black text-lg">N</span>
+                                                </div>
+                                                <span id="pwa-app-name" class="text-[10px] font-bold text-gray-800 mt-1.5 bg-white/80 px-2 py-0.5 rounded-full shadow-sm whitespace-nowrap overflow-hidden text-ellipsis max-w-full text-center">Nutri (Seu Nome)</span>
                                             </div>
                                         </div>
-                                        <button class="w-full bg-brand-500 text-white text-[11px] font-bold py-2.5 rounded-lg">Instalar App Web</button>
+                                        
+                                        <div class="absolute bottom-0 inset-x-0 bg-white p-3.5 rounded-t-2xl shadow-[0_-8px_16px_rgba(0,0,0,0.1)] z-30">
+                                            <div class="w-8 h-1 bg-gray-300 rounded-full mx-auto mb-2.5"></div>
+                                            <div class="flex items-center gap-2.5 mb-2.5">
+                                                <div class="w-9 h-9 bg-brand-500 rounded-xl flex items-center justify-center shrink-0">
+                                                    <span class="text-white font-bold text-sm">N</span>
+                                                </div>
+                                                <div>
+                                                    <h4 class="text-[11px] font-bold text-gray-900">Adicionar à tela de início</h4>
+                                                    <p class="text-[9px] text-gray-500">Acesso rápido ao seu plano.</p>
+                                                </div>
+                                            </div>
+                                            <button type="button" class="w-full bg-brand-500 text-white text-[10px] font-bold py-2 rounded-lg">Instalar App Web</button>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- SECTION 6: MAIS DE 30 FUNÇÕES NO SISTEMA (MINIMIZADO / EXPANSÍVEL) -->
-    <section id="funcionalidades" class="py-6 md:py-8 bg-[#f8f9fa] border-b border-gray-200 relative">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white border border-gray-200 rounded-3xl shadow-sm overflow-hidden">
-                <button type="button" aria-expanded="false" aria-controls="feat-body-mais30" onclick="toggleFeatureSection('mais30', this)" class="w-full p-6 sm:p-8 flex items-center justify-between gap-4 text-left hover:bg-gray-50 transition-colors cursor-pointer">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-2xl bg-brand-50 border border-brand-200 flex items-center justify-center text-2xl shrink-0">
-                            🚀
-                        </div>
-                        <div>
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-600 block mb-0.5">Ecossistema Completo</span>
-                            <h2 class="text-lg sm:text-2xl font-black text-gray-900 leading-snug">
-                                Dentre essas, são <span class="text-brand-600">mais de 30 funções</span> dentro do sistema
-                            </h2>
-                            <p class="text-xs sm:text-sm text-gray-500 mt-1">Clique para ver os módulos clínicos, especializados e de gestão inclusos</p>
-                        </div>
-                    </div>
-                    <span id="feat-icon-mais30" class="w-10 h-10 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-xl shrink-0 transition-transform">+</span>
-                </button>
-
-                <div id="feat-body-mais30" class="hidden px-6 pb-8 pt-5 sm:px-8 sm:pb-10 border-t border-gray-100 bg-brand-50/40">
-                    <p class="text-sm sm:text-base text-gray-600 mb-6">
-                        Tudo o que você precisa para gerenciar seu consultório e encantar seus pacientes em um único lugar, sem precisar contratar ferramentas separadas:
-                    </p>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
-                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
-                            <span class="text-xl shrink-0">📅</span>
-                            <div>
-                                <h4 class="font-bold text-gray-900 text-sm">Agendamento Inteligente</h4>
-                                <p class="text-xs text-gray-600 mt-0.5">Controle de horários, retornos e link público para o paciente marcar.</p>
+                <!-- CARD 4: MAIS DE 30 FUNÇÕES -->
+                <div id="funcionalidades" data-card="mais30" class="bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden transition-all">
+                    <button type="button" aria-expanded="false" aria-controls="feat-body-mais30" onclick="toggleFeatureSection('mais30', this)" class="w-full p-4 sm:p-5 flex items-center justify-between gap-3 text-left hover:bg-gray-50 transition-colors cursor-pointer">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 border border-brand-200 flex items-center justify-center text-xl shrink-0">
+                                🚀
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600 block">Ecossistema Completo</span>
+                                <h3 class="text-sm sm:text-base font-black text-gray-900 leading-snug">
+                                    Mais de 30 funções inclusas
+                                </h3>
+                                <p class="text-xs text-gray-500 truncate">Módulos clínicos, antropometria e gestão</p>
                             </div>
                         </div>
+                        <span id="feat-icon-mais30" class="w-8 h-8 rounded-full bg-gray-100 text-gray-700 flex items-center justify-center font-bold text-lg shrink-0 transition-colors">+</span>
+                    </button>
 
-                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
-                            <span class="text-xl shrink-0">📋</span>
-                            <div>
-                                <h4 class="font-bold text-gray-900 text-sm">Histórico de Consultas</h4>
-                                <p class="text-xs text-gray-600 mt-0.5">Linha do tempo completa com anamneses, evoluções, exames e anotações.</p>
+                    <div id="feat-body-mais30" class="hidden px-5 pb-6 pt-4 sm:px-6 sm:pb-7 border-t border-gray-100 bg-brand-50/40">
+                        <p class="text-xs sm:text-sm text-gray-600 mb-4">
+                            Tudo o que você precisa para gerenciar seu consultório e encantar seus pacientes em um único lugar:
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-left">
+                            <div class="bg-white border border-gray-200 rounded-xl p-3.5 flex items-start gap-2.5 shadow-sm">
+                                <span class="text-lg shrink-0">📅</span>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-xs sm:text-sm">Agendamento Inteligente</h4>
+                                    <p class="text-[11px] text-gray-600 mt-0.5">Controle de horários, retornos e link público para o paciente marcar.</p>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
-                            <span class="text-xl shrink-0">🤰</span>
-                            <div>
-                                <h4 class="font-bold text-gray-900 text-sm">Atendimento Especializado</h4>
-                                <p class="text-xs text-gray-600 mt-0.5">Protocolos e cálculos adaptados para gestantes, crianças, esportivo e clínico.</p>
+                            <div class="bg-white border border-gray-200 rounded-xl p-3.5 flex items-start gap-2.5 shadow-sm">
+                                <span class="text-lg shrink-0">📋</span>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-xs sm:text-sm">Histórico de Consultas</h4>
+                                    <p class="text-[11px] text-gray-600 mt-0.5">Linha do tempo completa com anamneses, evoluções, exames e anotações.</p>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
-                            <span class="text-xl shrink-0">🥗</span>
-                            <div>
-                                <h4 class="font-bold text-gray-900 text-sm">Banco de Alimentos Completo</h4>
-                                <p class="text-xs text-gray-600 mt-0.5">Tabelas oficiais (TACO, TBCA, etc.) e cadastro livre de alimentos e receitas.</p>
+                            <div class="bg-white border border-gray-200 rounded-xl p-3.5 flex items-start gap-2.5 shadow-sm">
+                                <span class="text-lg shrink-0">🤰</span>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-xs sm:text-sm">Atendimento Especializado</h4>
+                                    <p class="text-[11px] text-gray-600 mt-0.5">Protocolos e cálculos adaptados para gestantes, crianças, esportivo e clínico.</p>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
-                            <span class="text-xl shrink-0">📏</span>
-                            <div>
-                                <h4 class="font-bold text-gray-900 text-sm">Composição Corporal</h4>
-                                <p class="text-xs text-gray-600 mt-0.5">Protocolos de dobras cutâneas, bioimpedância, perímetros e gráficos visuais.</p>
+                            <div class="bg-white border border-gray-200 rounded-xl p-3.5 flex items-start gap-2.5 shadow-sm">
+                                <span class="text-lg shrink-0">🥗</span>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-xs sm:text-sm">Banco de Alimentos Completo</h4>
+                                    <p class="text-[11px] text-gray-600 mt-0.5">Tabelas oficiais (TACO, TBCA, etc.) e cadastro livre de alimentos e receitas.</p>
+                                </div>
                             </div>
-                        </div>
 
-                        <div class="bg-white border border-gray-200 rounded-2xl p-4 flex items-start gap-3 shadow-sm">
-                            <span class="text-xl shrink-0">✨</span>
-                            <div>
-                                <h4 class="font-bold text-gray-900 text-sm">E muito mais...</h4>
-                                <p class="text-xs text-gray-600 mt-0.5">Suplementação, recibos, atestados, lista de compras, diário e HELP Nutri!.</p>
+                            <div class="bg-white border border-gray-200 rounded-xl p-3.5 flex items-start gap-2.5 shadow-sm">
+                                <span class="text-lg shrink-0">📏</span>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-xs sm:text-sm">Composição Corporal</h4>
+                                    <p class="text-[11px] text-gray-600 mt-0.5">Protocolos de dobras cutâneas, bioimpedância, perímetros e gráficos visuais.</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white border border-gray-200 rounded-xl p-3.5 flex items-start gap-2.5 shadow-sm">
+                                <span class="text-lg shrink-0">✨</span>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-xs sm:text-sm">E muito mais...</h4>
+                                    <p class="text-[11px] text-gray-600 mt-0.5">Suplementação, recibos, atestados, lista de compras, diário e HELP Nutri!.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -736,13 +707,13 @@
             </div>
 
             <p class="text-xs text-gray-500 text-center mt-4 px-4">
-- Os dados de mercado correspondem à média cobrada pelas grandes empresas de softwares de nutrição no Brasil.
+                - Os dados de mercado correspondem à média cobrada pelas grandes empresas de softwares de nutrição no Brasil.
             </p>
 
         </div>
     </section>
 
-    <!-- COMPARATIVO MATEMÁTICO REAL (ROI Card Melhorado) -->
+    <!-- COMPARATIVO MATEMÁTICO REAL (ROI Card) -->
     <section class="py-20 md:py-24 bg-white border-b border-gray-200 relative">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-gradient-to-br from-brand-50 via-white to-emerald-50 border border-brand-200 rounded-3xl p-8 md:p-14 relative overflow-hidden shadow-xl">
@@ -803,14 +774,13 @@
                     Seu Software. Sua Marca. <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-emerald-500">Pagamento Único.</span>
                 </h3>
 
-                <!-- Divisor Decorativo -->
                 <div class="w-24 h-1 bg-gradient-to-r from-brand-500 to-emerald-400 mx-auto my-6 rounded-full"></div>
 
                 <p class="text-gray-600 max-w-2xl mx-auto text-sm sm:text-lg mb-10 leading-relaxed font-medium">
                     Sem amarras. Sem mensalidades abusivas. A ferramenta é <strong class="text-gray-900">vitalícia e totalmente sua</strong>. Desenvolvido por especialistas para impulsionar a sua autoridade clínica.
                 </p>
 
-                <!-- Pricing Container (Passo a passo CONDENSADO) -->
+                <!-- Pricing Container -->
                 <div class="bg-gray-50 max-w-2xl mx-auto p-6 md:p-8 rounded-2xl border border-gray-200 mb-10 text-left space-y-4">
                     <h4 class="text-gray-900 font-bold text-lg flex items-center gap-2 mb-2">
                         <span>🤝</span> Como adquirir seu acesso:
@@ -972,7 +942,6 @@
         let simPatientPage = 'login';
         let simProfPage = 'Dashboard';
         
-        // Menus do painel administrativo
         const simSections = [
             ['DASHBOARD',['Dashboard','Tarefas']],
             ['GESTÃO E AGENDAMENTOS',['Agenda','Financeiro','Recibos']],
@@ -982,7 +951,6 @@
             ['SISTEMA',['Personalização','Configurações','Atualização sistema']]
         ];
         
-        // Atalhos da nova área interna do paciente
         const simShortcuts = [
             ['Orientações','▤'],
             ['Composição corporal','🧍'],
@@ -1006,10 +974,8 @@
             simRoot.querySelectorAll('.sim-swatch').forEach(x=>{let active=x.dataset.color===hex;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active));});
         }
         
-        // Logo minimalista fictícia para a tela de login do paciente
         const simLogoSvg = `<svg width="26" height="26" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="18" cy="18" r="14" stroke="var(--sim-accent)" stroke-width="3"/><path d="M18 10C14 14 14 22 18 26C22 22 22 14 18 10Z" fill="var(--sim-accent)" opacity="0.25"/><path d="M18 11V25M13 17H23" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round"/></svg>`;
 
-        // Todos os dados abaixo são fictícios e servem exclusivamente à prévia do software.
         const simMealData = [
           {name:'Café da manhã',icon:'☀️',time:'07:30',foods:['2 fatias de pão integral','1 ovo mexido','1 banana média','Café sem açúcar'],kcal:365,protein:'19 g',carbs:'48 g',fat:'11 g'},
           {name:'Almoço',icon:'🍛',time:'12:30',foods:['4 colheres de arroz integral','1 concha de feijão','120 g de frango grelhado','Salada com azeite'],kcal:540,protein:'42 g',carbs:'58 g',fat:'15 g'},
@@ -1114,10 +1080,18 @@
         simSetColor('#e6ae00');
         simRender();
 
+        // Copia o link de exemplo com fallback compatível com iframes
         function copyBookingLink(btn) {
-            if (navigator.clipboard) {
-                navigator.clipboard.writeText('https://seunome.web.app/agendar/').catch(() => {});
-            }
+            const url = 'https://seunome.web.app/agendar/';
+            const tempInput = document.createElement('input');
+            tempInput.value = url;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+            } catch (e) {}
+            document.body.removeChild(tempInput);
+
             const original = btn.innerHTML;
             btn.innerHTML = '✓ Link copiado!';
             btn.classList.add('border-emerald-400', 'text-emerald-700', 'bg-emerald-50');
@@ -1127,9 +1101,11 @@
             }, 2000);
         }
 
+        // Expande/recolhe os cards compactos (2 por linha) apenas quando clicados
         function toggleFeatureSection(key, btnEl) {
             const body = document.getElementById(`feat-body-${key}`);
             const icon = document.getElementById(`feat-icon-${key}`);
+            const card = document.querySelector(`[data-card="${key}"]`);
             if (!body || !icon) return;
 
             const isHidden = body.classList.contains('hidden');
@@ -1138,12 +1114,18 @@
                 icon.textContent = "−";
                 icon.classList.add('bg-brand-500', 'text-white');
                 icon.classList.remove('bg-gray-100', 'text-gray-700');
+                if (card) {
+                    card.classList.add('md:col-span-2', 'border-brand-500', 'ring-2', 'ring-brand-500/20');
+                }
                 if (btnEl) btnEl.setAttribute('aria-expanded', 'true');
             } else {
                 body.classList.add('hidden');
                 icon.textContent = "+";
                 icon.classList.remove('bg-brand-500', 'text-white');
                 icon.classList.add('bg-gray-100', 'text-gray-700');
+                if (card) {
+                    card.classList.remove('md:col-span-2', 'border-brand-500', 'ring-2', 'ring-brand-500/20');
+                }
                 if (btnEl) btnEl.setAttribute('aria-expanded', 'false');
             }
         }
